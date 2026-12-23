@@ -1,0 +1,33 @@
+# Privasi / Privacy
+
+## Bahasa Indonesia
+
+Profil lokal di %APPDATA%\Bara & Kilat\Profil menyimpan pengaturan dan data fitur seperti tugas, catatan, riwayat dan cache. Integrasi aktif dapat membaca clipboard, notifikasi, jendela, media, berkas dan kegiatan agen di komputer. Jangan bagikan folder profil. Untuk menghapus data lokal, putuskan integrasi, keluar dari aplikasi, lalu hapus profil setelah mencadangkan data yang diperlukan.
+
+Saat dipakai, cuaca mengirim koordinat dibulatkan ke MET Norway. Mode lirik mengirim judul, artis, album dan durasi ke LRCLIB serta menyimpan hasil di cache. Pencarian lirik dapat dimatikan di pengaturan Musik. Kurs memakai Frankfurter atau ExchangeRate-API. Pencarian kota dan hitungan salat berjalan lokal.
+
+Asisten mengirim konteks, pesan dan isi lampiran yang dipilih ke penyedia yang Anda atur. iCal dan pratinjau tautan dapat menghubungi situs terkait. Pemeriksaan pembaruan menghubungi GitHub saat mulai dan tiap 12 jam, tanpa token atau isi profil. Unduhan otomatis awalnya mati. Atur keduanya di Tentang. Donasi membuka SociaBuzz di peramban. Layanan daring menerima alamat IP dan menerapkan kebijakan penyimpanan masing-masing. Penghapusan profil tidak menghapus salinan di layanan lain.
+
+Pembaruan memakai GitHub Releases. GitHub dan penyedia pengirimannya dapat melihat alamat IP, waktu, nama pengunduh dan alamat berkas yang diminta. Aplikasi tidak mengirim catatan, pertanyaan agen, kunci API, riwayat media atau identitas akun GitHub saat memeriksa pembaruan. Buka Pengaturan → Tentang untuk mengubah pemeriksaan dan unduhan otomatis.
+
+Saat profil agen tersedia, aplikasi dapat menambahkan blok petunjuk yang ditandai ke panduan Codex atau Claude Code dan mencadangkan berkas lama. Kilat mendaftarkan alat pertanyaan lokal melalui Codex CLI. Bara dapat menambahkan penerima AskUserQuestion. Periksa pilihan ini di Pengaturan → Agen. Untuk izin tindakan, pengguna harus menghubungkan penerima tersebut secara terpisah. Teks pertanyaan, aktivitas dan judul sesi dapat terlihat di layar. Jangan memasukkan rahasia atau data pribadi sensitif.
+
+Kunci layanan disimpan menggunakan fasilitas enkripsi Windows melalui Electron bila tersedia. Jika enkripsi tidak tersedia, aplikasi dapat memakai penyimpanan sementara di memori. Cadangan profil disimpan di %APPDATA%\Bara & Kilat\Cadangan. Pemasang, data peluncur dan berkas unduhan berada di %LOCALAPPDATA%\Bara & Kilat. Hapus cadangan terpisah bila tidak diperlukan. Jangan bagikan profil, log, cadangan maupun konfigurasi agen dalam laporan publik.
+
+## English
+
+The local profile at %APPDATA%\Bara & Kilat\Profil stores settings and feature data such as tasks, notes, history and caches. Enabled integrations may read clipboard contents, notifications, windows, media, files and agent activity on your device. Keep the profile private. To erase local data, disconnect integrations, exit the app and delete the profile after backing up what you need.
+
+Weather sends rounded coordinates to MET Norway. Lyrics mode sends track title, artist, album and duration to LRCLIB and caches results. You can disable lookups in Music settings. Rates use Frankfurter or ExchangeRate-API. City lookup and prayer calculations run locally.
+
+The assistant sends context, messages and selected attachment contents to the configured provider. iCal and link previews may contact the relevant sites. Update checks contact GitHub at startup and every 12 hours without tokens or profile data. Automatic downloads are off by default. Change either option in About. Donations open SociaBuzz in your browser. Online services receive your IP address and apply their own retention policies. Deleting the profile does not remove external copies.
+
+Updates use GitHub Releases. GitHub and its delivery providers can see the IP address, timestamp, updater name and requested file URL. Update checks do not send notes, agent questions, API keys, media history or GitHub account identity. Use Settings → About to change automatic checks and downloads.
+
+When agent profiles exist, the app can add marked instructions to Codex or Claude Code guidance files and back up the originals. Kilat registers a local question tool through the Codex CLI. Bara can add an AskUserQuestion handler. Review these options in Settings → Agents. Action approvals require a separate connection. Session titles, activity and questions may appear on screen. Keep sensitive data and credentials out of questions.
+
+Service keys use Windows encryption through Electron when available. The app can fall back to temporary memory when encryption is unavailable. Profile backups live in %APPDATA%\Bara & Kilat\Cadangan. Setup uses %LOCALAPPDATA%\Bara & Kilat for installed versions, launcher data and downloads. Remove backups separately if no longer needed. Keep profiles, logs, backups and agent configuration out of public reports.
+
+[GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+
+© 2026 Luzware Digital Goods
