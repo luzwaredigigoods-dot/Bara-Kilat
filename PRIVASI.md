@@ -6,6 +6,8 @@ Profil lokal di %APPDATA%\Bara & Kilat\Profil menyimpan pengaturan dan data fitu
 
 Saat dipakai, cuaca mengirim koordinat dibulatkan ke MET Norway. Mode lirik mengirim judul, artis, album dan durasi ke LRCLIB serta menyimpan hasil di cache. Pencarian lirik dapat dimatikan di pengaturan Musik. Kurs memakai Frankfurter atau ExchangeRate-API. Pencarian kota dan hitungan salat berjalan lokal.
 
+Fitur Sesi cloud bersifat opsional. Hubungkan memeriksa rute Tailscale Funnel melalui HTTPS. Mengaktifkan Funnel membuka penerima status ke internet dan rute tetap aktif setelah aplikasi ditutup. Pengirim dapat mengirim waktu, ID sesi, nama proyek, nama alat dan status tugas. Simpan token hanya di lingkungan yang Anda percayai. Izin cloud dijawab di aplikasi penyedia.
+
 Asisten mengirim konteks, pesan dan isi lampiran yang dipilih ke penyedia yang Anda atur. iCal dan pratinjau tautan dapat menghubungi situs terkait. Pemeriksaan pembaruan menghubungi GitHub saat mulai dan tiap 12 jam, tanpa token atau isi profil. Unduhan otomatis awalnya mati. Atur keduanya di Tentang. Donasi membuka SociaBuzz di peramban. Layanan daring menerima alamat IP dan menerapkan kebijakan penyimpanan masing-masing. Penghapusan profil tidak menghapus salinan di layanan lain.
 
 Pembaruan memakai GitHub Releases. GitHub dan penyedia pengirimannya dapat melihat alamat IP, waktu, nama pengunduh dan alamat berkas yang diminta. Aplikasi tidak mengirim catatan, pertanyaan agen, kunci API, riwayat media atau identitas akun GitHub saat memeriksa pembaruan. Buka Pengaturan → Tentang untuk mengubah pemeriksaan dan unduhan otomatis.
@@ -19,6 +21,8 @@ Kunci layanan disimpan menggunakan fasilitas enkripsi Windows melalui Electron b
 The local profile at %APPDATA%\Bara & Kilat\Profil stores settings and feature data such as tasks, notes, history and caches. Enabled integrations may read clipboard contents, notifications, windows, media, files and agent activity on your device. Keep the profile private. To erase local data, disconnect integrations, exit the app and delete the profile after backing up what you need.
 
 Weather sends rounded coordinates to MET Norway. Lyrics mode sends track title, artist, album and duration to LRCLIB and caches results. You can disable lookups in Music settings. Rates use Frankfurter or ExchangeRate-API. City lookup and prayer calculations run locally.
+
+Cloud sessions are optional. Connect checks the Tailscale Funnel route over HTTPS. Enabling Funnel exposes the status receiver to the internet and the route stays active after the app closes. Senders can report timestamps, session IDs, project names, tool names and task status. Store the token only in a trusted environment. Answer cloud approvals in the provider’s app.
 
 The assistant sends context, messages and selected attachment contents to the configured provider. iCal and link previews may contact the relevant sites. Update checks contact GitHub at startup and every 12 hours without tokens or profile data. Automatic downloads are off by default. Change either option in About. Donations open SociaBuzz in your browser. Online services receive your IP address and apply their own retention policies. Deleting the profile does not remove external copies.
 

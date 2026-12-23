@@ -1,5 +1,19 @@
 # Riwayat perubahan / Changelog
 
+## [1.26.31](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/tag/v1.26.31)
+
+### Bahasa Indonesia
+
+- Pemasang memakai jalur sementara yang lebih pendek untuk memeriksa paket. Jika jalur TEMP terlalu panjang, pemeriksaan beralih ke folder sementara akun Windows tanpa mengubah pengaturan sistem.
+- Sesi cloud memiliki tombol Hubungkan untuk Claude Code dan Codex. Pemeriksaan membedakan jalur yang siap dari laporan tugas yang benar-benar diterima. Pemasangan pertama tetap memerlukan pengaturan di akun penyedia.
+- Untuk memperbarui dari versi 1.26.30, buka **Pengaturan → Tentang → Periksa pembaruan**, pilih **Perbarui**, lalu **Mulai ulang** saat siap. Pilih **Nanti** untuk menunda.
+
+### English
+
+- Setup uses a shorter temporary path to verify the package. When TEMP is too long, verification uses the Windows account’s temporary folder without changing system settings.
+- Cloud sessions now have separate Connect buttons for Claude Code and Codex. The app distinguishes a working route from a received task report. First-time setup still requires configuration in the provider account.
+- To update from version 1.26.30, open **Settings → About → Check for updates**, select **Update**, then choose **Restart** when ready. Choose **Later** to postpone.
+
 ## [1.26.30](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/tag/v1.26.30)
 
 ### Bahasa Indonesia
@@ -20,6 +34,6 @@
 
 ## 1.26.29
 
-Versi sebelumnya memuat kebijakan, lisensi, donasi sukarela, dan pemeriksaan versi lokal. Untuk beralih ke 1.26.30, gunakan [unduhan terbaru](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest).
+Versi sebelumnya memuat kebijakan, lisensi, donasi sukarela, dan pemeriksaan versi lokal. Untuk beralih ke versi terbaru, gunakan [unduhan terbaru](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest).
 
 The previous build included privacy information, licenses, optional donations and local version checks. Use the [latest download](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest) to upgrade.
