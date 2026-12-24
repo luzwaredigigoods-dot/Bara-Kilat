@@ -2,13 +2,13 @@
 
 ## Bahasa Indonesia
 
-Paket 2.0.0 belum memakai tanda tangan Authenticode dengan sertifikat penerbit Windows. Windows dapat memperingatkan tentang penerbit yang tidak dikenal. Periksa alamat repositori dan berkas sebelum membuka. Jika nilai berbeda, hentikan pemasangan.
+Paket 2.0.1 belum memakai tanda tangan Authenticode dengan sertifikat penerbit Windows. Windows dapat memperingatkan tentang penerbit yang tidak dikenal. Periksa alamat repositori dan berkas sebelum membuka. Jika nilai berbeda, hentikan pemasangan.
 
 Unduh **SHA256SUMS.txt**, **SHA256SUMS.txt.sig**, dan **Bara-Kilat-public.pem** bersama pemasang atau ZIP dari [rilis yang sama](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest). Jalankan perintah PowerShell 7 di bawah dalam folder unduhan. Ganti nama pemasang dengan nama ZIP bila perlu. Bandingkan sidik jari kunci dengan salinan tepercaya yang disimpan sebelumnya. Kunci yang baru diambil dari lokasi yang sama dengan paket tidak dapat membuktikan identitas penerbit secara mandiri.
 
 ## English
 
-Version 2.0.0 has no Windows Authenticode publisher signature. Windows may display an unknown publisher warning. Check the repository address and verify the files before opening them. Stop if any check fails.
+Version 2.0.1 has no Windows Authenticode publisher signature. Windows may display an unknown publisher warning. Check the repository address and verify the files before opening them. Stop if any check fails.
 
 Download **SHA256SUMS.txt**, **SHA256SUMS.txt.sig**, and **Bara-Kilat-public.pem** alongside the installer or portable ZIP from the [same release](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest). Run the PowerShell 7 commands below in that folder. Substitute the ZIP filename if needed. Compare the public key fingerprint with a trusted copy saved earlier. A key downloaded alongside a package cannot establish publisher identity by itself.
 

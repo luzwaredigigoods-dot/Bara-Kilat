@@ -1,6 +1,20 @@
 # Riwayat perubahan / Changelog
 
-## 2.0.0
+## [2.0.1](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/tag/v2.0.1)
+
+### Bahasa Indonesia
+
+- Setiap sesi Claude Code dan Codex kini memiliki pemberitahuan dan animasi selesai sendiri. Jika satu sesi selesai saat sesi lain masih bekerja, Bara atau Kilat tetap menampilkan kabarnya.
+- Saat sesi yang sama melanjutkan pekerjaan, animasi selesainya berhenti. Aktivitas sesi lain tetap terlihat.
+- Tampilan Gulungan memakai pola kayu dan kertas dari CSS sehingga paket tidak memerlukan dua gambar tekstur lama.
+
+### English
+
+- Each Claude Code and Codex session now has its own completion notification and animation. Bara or Kilat shows when one session finishes even while another is still working.
+- When that session resumes work, its completion animation stops. Other sessions keep their activity indicators.
+- The scroll theme now draws its wood and paper patterns in CSS, removing two image files from the package.
+
+## [2.0.0](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/tag/v2.0.0)
 
 - Start Senja menampilkan panorama tanpa sapaan. Tab Pengaturan dan pilihan bahasa kini bergerak mengikuti pilihan Anda.
 - Bara dan Kilat mengikuti aktivitas lokal Claude Code dan Codex. Animasi membaca, mengetik dan menguji berulang selama aktivitas terdeteksi. Perintah yang tidak dikenali memakai animasi proses umum.
