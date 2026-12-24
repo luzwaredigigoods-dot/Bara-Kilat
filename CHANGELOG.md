@@ -1,5 +1,19 @@
 # Riwayat perubahan / Changelog
 
+## 2.0.0
+
+- Start Senja menampilkan panorama tanpa sapaan. Tab Pengaturan dan pilihan bahasa kini bergerak mengikuti pilihan Anda.
+- Bara dan Kilat mengikuti aktivitas lokal Claude Code dan Codex. Animasi membaca, mengetik dan menguji berulang selama aktivitas terdeteksi. Perintah yang tidak dikenali memakai animasi proses umum.
+- Buka Pengaturan → Agen untuk menghubungkan pertanyaan dan izin. Codex mungkin meminta Anda meninjau hook. Profil lama tetap digunakan saat memperbarui.
+- Paket Windows x64 memiliki tanda tangan pembaruan aplikasi. Belum ada sertifikat penerbit Windows. Lihat [verifikasi](VERIFIKASI.md).
+
+### English
+
+- Start features a sunset panorama without a greeting. Settings tabs and language selection now animate.
+- Bara and Kilat follow local Claude Code and Codex activity. Reading, typing and testing animations repeat while detected. Unrecognized commands use the general processing animation.
+- Open Settings → Agents to connect questions and permissions. Codex may require hook review. Updates reuse the existing profile.
+- Windows x64 packages include application update signatures. No Windows publisher certificate is included. See [verification](VERIFIKASI.md).
+
 ## [1.26.31](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/tag/v1.26.31)
 
 ### Bahasa Indonesia

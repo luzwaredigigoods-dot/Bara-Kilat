@@ -13,15 +13,15 @@ Bara & Kilat menempatkan tugas, agenda, catatan, kontrol musik dan kabar aplikas
 3. Arahkan kursor ke notch, lalu pilih fitur. Tekan **Ctrl + Alt + B** untuk membuka panel dengan pintasan bawaan. Saat aplikasi berjalan, **Ctrl + Alt + Shift + B** memulihkan taskbar.
 4. Di **Pengaturan → Tentang**, pilih **Periksa pembaruan**. Aplikasi memeriksa rilis stabil di GitHub ketika dibuka dan setiap 12 jam. Pemeriksaan otomatis bisa dimatikan. Unduh otomatis mati secara bawaan. Pilih **Perbarui** untuk mengunduh dan **Mulai ulang** untuk memasang. **Nanti** mempertahankan sesi saat ini.
 
-Kedua paket memakai profil akun Windows yang sama dan mendaftarkan peluncur di Start. Saat profil agen yang didukung ditemukan, aplikasi dapat memasang integrasi pertanyaan lokal dan mencadangkan pengaturan terkait. Izin tindakan terpisah dari pilihan tugas. Tinjau **Pengaturan → Agen** dan [Privasi](PRIVASI.md) sebelum mengaktifkan integrasi tambahan.
+Kedua paket memakai profil akun Windows yang sama dan mendaftarkan peluncur di Start. Setelah Anda mengonfirmasi sambungan di Pengaturan → Agen, aplikasi dapat memasang integrasi pertanyaan lokal dan mencadangkan pengaturan terkait. Izin tindakan terpisah dari pilihan tugas. Tinjau **Pengaturan → Agen** dan [Privasi](PRIVASI.md) sebelum mengaktifkan integrasi tambahan.
 
 Untuk menghapus aplikasi, putuskan integrasi agen, matikan Mulai bersama Windows dan mode tanpa taskbar, kemudian keluar dari aplikasi. Hapus folder aplikasi dan pintasannya. Profil dan cadangan terpisah dari program. Simpan data yang diperlukan sebelum menghapusnya.
 
-### Sesi cloud opsional
+### Lokasi, kalender dan agen
 
-Buka **Pengaturan → Agen → Sesi cloud**. Pilih **Hubungkan** pada Claude Code atau Codex. Pemeriksaan menggunakan [Tailscale Funnel](https://tailscale.com/docs/reference/tailscale-cli/funnel). Jika perlu membuat rute publik baru, aplikasi meminta konfirmasi. Funnel dapat tetap aktif setelah aplikasi keluar. Tinjau rute yang akan dimatikan di **Lanjutan**.
-
-**Jalur siap** berarti pemeriksaan mencapai penerima. **Laporan sesi diterima** muncul setelah status agen masuk. Saat pertama kali memasang, buka **Pemasangan pertama** dan ikuti petunjuk di lingkungan [Claude Code](https://code.claude.com/docs/en/claude-code-on-the-web) atau [Codex](https://learn.chatgpt.com/docs/environments/cloud-environments). Pertahankan skrip lain yang sudah ada. Izinkan hanya host tujuan. Jangan tempel token ke percakapan, kode, atau laporan masalah. Mulai tugas baru untuk menguji pengiriman. Laporan Codex bergantung pada agen yang menjalankan instruksi. Jawab izin di aplikasi penyedia.
+- Atur **Umum → Lokasi** untuk cuaca dan waktu salat. Lokasi Windows dan kota manual tersedia meskipun menu Salat disembunyikan.
+- Agenda dapat digunakan tanpa akun. Opsi iCal di **Fitur → Agenda** menampilkan jadwal dari tautan kalender pribadi tanpa mengubah kalender asal.
+- Pemasangan baru memantau sesi lokal Claude Code dan Codex. Notifikasi Windows dari Codex tidak memastikan sebuah tugas selesai. Profil yang pernah mengatur cloud masih dapat mengelola koneksinya di **Agen → Sesi cloud**. Mematikan penerima tidak otomatis mematikan Tailscale Funnel.
 
 ## English
 
@@ -32,15 +32,15 @@ Bara & Kilat puts tasks, calendar events, notes, media controls and notification
 3. Hover over the notch or press **Ctrl + Alt + B** with default shortcuts. Select English in **Pengaturan → Umum → Bahasa**. Press **Ctrl + Alt + Shift + B** while the app is running to restore the taskbar.
 4. Open **Settings → About → Check for updates**. Stable releases are checked on startup and every 12 hours. You can turn this off. Automatic downloads are off by default. Choose **Update** to download and **Restart** to install. Choose **Later** to keep working.
 
-Both packages share a Windows user profile and register a Start shortcut. If supported agent profiles are found, the app can install local question integrations and back up the affected configuration. Task choices are separate from action approvals. Check **Settings → Agents** and [Privacy](PRIVASI.md) before enabling further integrations.
+Both packages share a Windows user profile and register a Start shortcut. After you confirm a connection in Settings → Agents, the app can install local question integrations and back up the affected configuration. Task choices are separate from action approvals. Check **Settings → Agents** and [Privacy](PRIVASI.md) before enabling further integrations.
 
 To remove the app, disconnect the agent integrations, disable startup and taskbar replacement, and quit. Remove the program folders and shortcuts. Back up any data you want to keep before deleting profiles or backups.
 
-### Optional cloud sessions
+### Location, calendar and agents
 
-Open **Settings → Agents → Cloud sessions**. Choose **Connect** for Claude Code or Codex. The check uses [Tailscale Funnel](https://tailscale.com/docs/reference/tailscale-cli/funnel). The app asks before creating a public route. Funnel can stay active after the app closes. Review the route under **Advanced** before turning it off.
-
-**Connection ready** means the check reached your receiver. **Session report received** appears after an agent sends a status update. For new connections, open **First-time setup** and follow the instructions in your [Claude Code](https://code.claude.com/docs/en/claude-code-on-the-web) or [Codex](https://learn.chatgpt.com/docs/environments/cloud-environments) environment. Keep existing scripts intact. Allow only the intended host. Keep the token out of chat, code and issue reports. Start a new task to test delivery. Codex reports depend on the agent following the instructions. Answer approval requests in the provider’s app.
+- Use **General → Location** for weather and prayer times. Windows location and manual city selection work even when the Prayer menu is hidden.
+- The calendar works without an account. Use iCal in **Features → Calendar** to view an external calendar through its private link. Changes are not sent back.
+- New installations monitor local Claude Code and Codex sessions. Windows notifications from Codex do not confirm task completion. Existing cloud configurations remain manageable in **Agents → Cloud sessions**. Turning off the receiver does not turn off Tailscale Funnel.
 
 [Lisensi / License](LISENSI.md) · [Privasi / Privacy](PRIVASI.md) · [Verifikasi / Verification](VERIFIKASI.md) · [Semua rilis / All releases](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases)
 
