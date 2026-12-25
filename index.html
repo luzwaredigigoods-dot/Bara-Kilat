@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="id" data-theme="siang">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-K63HHIn/unEWS8dvTm+1LSpCxX2mkeYD3vZwhDuTxcc='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; frame-src 'self' about:; media-src 'self' data: blob:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'self'; object-src 'none'; worker-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#bde3ff">
+  <title>Bara &amp; Kilat — Notch interaktif untuk Windows 11</title>
+  <meta name="description" content="Coba Bara &amp; Kilat langsung di browser. Unduh gratis untuk Windows 11 x64, periksa berkas dan ikuti panduan instalasinya.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bara &amp; Kilat — Notch interaktif untuk Windows 11">
+  <meta property="og:description" content="Jam, musik, agenda, dan dua maskot di layar Windows. Pilih sendiri menu notch yang kamu pakai setiap hari.">
+  <meta property="og:image" content="assets/bagikan.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Bara berwarna jingga dan Kilat berwarna ungu mengapit notch interaktif di antara awan.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/simbol.svg">
+
+  <link rel="preload" as="image" href="assets/duo.webp">
+  <link rel="stylesheet" href="gaya.css" integrity="sha384-fGg+FsNzusvnkg5pq8R0OVtjBFh62FEUaWgStQlZf2uGJkdjWeTv/L1nJ/Kk96mB">
+  <link rel="stylesheet" href="panel.css" integrity="sha384-K1jgWKNZORTW8+4XfQ6501s151Sdy3IwBNixEi4NsgaqSMGvMaFwQoe1RJwJmuuv">
+  <script src="assets/adegan.js" integrity="sha384-2spBAQXE4ik1wlD6Be81J25urg3AC/9HOv0MOT01DmRyZjWDo93lg64QXVep18PE" defer></script>
+  <script src="demo.js" integrity="sha384-x/6bFdv0OjCK88yQK8bRWg6hqMl3tL1QKXXJL8LoEpLKJHoMNYKbgsZk/A6xdJKJ" defer></script>
+</head>
+<body>
+  <a class="skip" href="#percobaan">Langsung coba notch</a>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="defs" aria-hidden="true"><defs>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="i-unduh" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.1 15 8.5l7 .9-5.1 5 1.3 6.9-6.2-3.4-6.2 3.4 1.3-6.9L2 9.4l7-.9Z"/></symbol>
+<symbol id="i-dukung" viewBox="0 0 24 24"><path d="M20 4.9c-2.3-2.2-6-1.8-8 .8-2-2.6-5.7-3-8-.8-2.8 2.7-2.4 6.4.1 9L12 21l7.9-7.1c2.5-2.6 2.9-6.3.1-9Z"/></symbol>
+<symbol id="i-lindung" viewBox="0 0 24 24"><path d="M12 2c2.4 1.9 5.3 3.1 8.5 3.5v6c0 4.8-3.5 8.5-8.5 10.5-5-2-8.5-5.7-8.5-10.5v-6C6.7 5.1 9.6 3.9 12 2Z"/><path d="M12 8v4m0 3h.01"/></symbol>
+<symbol id="i-berkas" viewBox="0 0 24 24"><path d="M18 10.5V7l-5-5H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h5M13 2v5h5M8 11h3m-3 4h2"/><circle cx="17" cy="16" r="3.6"/><path d="m20 19 2.4 2.4"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" /></symbol>
+<symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" /></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16" />
+  <path d="M4 12h16" />
+  <path d="M4 19h16" /></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" /></symbol>
+<symbol id="i-clock-3" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" />
+  <path d="M12 6v6h4" /></symbol>
+<symbol id="i-music-2" viewBox="0 0 24 24"><path d="m19 6-5.2-3.9a.5.5 0 0 0-.8.4V18" />
+  <circle cx="9" cy="18" r="4" /></symbol>
+<symbol id="i-bot" viewBox="0 0 24 24"><path d="M12 8V4H8" />
+  <rect width="16" height="12" x="4" y="8" rx="2" />
+  <path d="M2 14h2" />
+  <path d="M20 14h2" />
+  <path d="M15 13v2" />
+  <path d="M9 13v2" /></symbol>
+<symbol id="i-cloud-sun" viewBox="0 0 24 24"><path d="M12 2v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="M20 12h2" />
+  <path d="m19.07 4.93-1.41 1.41" />
+  <path d="M15.947 12.65a4 4 0 0 0-5.925-4.128" />
+  <path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6" /></symbol>
+<symbol id="i-moon-star" viewBox="0 0 24 24"><path d="M18 5h4" />
+  <path d="M20 3v4" />
+  <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></symbol>
+<symbol id="i-chevrons-down" viewBox="0 0 24 24"><path d="m7 6 5 5 5-5" />
+  <path d="m7 13 5 5 5-5" /></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><rect x="14" y="3" width="5" height="18" rx="1" />
+  <rect x="5" y="3" width="5" height="18" rx="1" /></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></symbol>
+<symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></symbol>
+<symbol id="i-timer" viewBox="0 0 24 24"><line x1="10" x2="14" y1="2" y2="2" />
+  <line x1="12" x2="15" y1="14" y2="11" />
+  <circle cx="12" cy="14" r="8" /></symbol>
+<symbol id="i-panel-top" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M3 9h18" /></symbol>
+<symbol id="i-layout-grid" viewBox="0 0 24 24"><rect width="7" height="7" x="3" y="3" rx="1" />
+  <rect width="7" height="7" x="14" y="3" rx="1" />
+  <rect width="7" height="7" x="14" y="14" rx="1" />
+  <rect width="7" height="7" x="3" y="14" rx="1" /></symbol>
+<symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+<symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" /></symbol>
+<symbol id="i-move" viewBox="0 0 24 24"><path d="M12 2v20" />
+  <path d="m15 19-3 3-3-3" />
+  <path d="m19 9 3 3-3 3" />
+  <path d="M2 12h20" />
+  <path d="m5 9-3 3 3 3" />
+  <path d="m9 5 3-3 3 3" /></symbol>
+<symbol id="i-file-music" viewBox="0 0 24 24"><path d="M11.65 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v10.35" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M8 20v-7l3 1.474" />
+  <circle cx="6" cy="20" r="2" /></symbol>
+<symbol id="i-rotate-ccw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+  <path d="M3 3v5h5" /></symbol>
+<symbol id="i-maximize-2" viewBox="0 0 24 24"><path d="M15 3h6v6" />
+  <path d="m21 3-7 7" />
+  <path d="m3 21 7-7" />
+  <path d="M9 21H3v-6" /></symbol>
+<symbol id="i-circle-play" viewBox="0 0 24 24"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z" />
+  <circle cx="12" cy="12" r="10" /></symbol>
+<symbol id="i-orbit" viewBox="0 0 24 24"><path d="M20.341 6.484A10 10 0 0 1 10.266 21.85" />
+  <path d="M3.659 17.516A10 10 0 0 1 13.74 2.152" />
+  <circle cx="12" cy="12" r="3" />
+  <circle cx="19" cy="5" r="2" />
+  <circle cx="5" cy="19" r="2" /></symbol>
+<symbol id="i-hand" viewBox="0 0 24 24"><path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2" />
+  <path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2" />
+  <path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8" />
+  <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" /></symbol>
+<symbol id="i-zap" viewBox="0 0 24 24"><path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" /></symbol>
+<symbol id="i-message-circle-question-mark" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+  <path d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" />
+  <path d="M12 17h.01" /></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14" />
+  <path d="M12 5v14" /></symbol>
+<symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7" />
+  <path d="M12 19V5" /></symbol>
+<symbol id="i-volume-2" viewBox="0 0 24 24">
+  <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" />
+  <path d="M16 9a5 5 0 0 1 0 6" />
+  <path d="M19.364 18.364a9 9 0 0 0 0-12.728" />
+</symbol>
+<symbol id="i-volume-x" viewBox="0 0 24 24">
+  <path d="M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z" />
+  <path d="m16.5 14.5 5-5" />
+  <path d="m16.5 9.5 5 5" />
+</symbol></defs></svg>
+  <main>
+    <section class="hero sky" id="beranda" aria-labelledby="title">
+      <header class="topbar wrap">
+        <a class="brand" href="#beranda" aria-label="Bara &amp; Kilat, beranda">
+          <img src="assets/logo.svg" width="38" height="40" alt="">Bara &amp; Kilat
+        </a>
+        <nav id="nav" aria-label="Navigasi utama">
+          <a href="#beranda" aria-current="page">Beranda</a>
+          <a href="#fitur">Fitur</a>
+          <a href="#maskot">Maskot</a>
+          <a href="#instalasi">Cara instal</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <div class="top-actions">
+          <button class="theme circle" title="Ganti ke tema malam" aria-label="Ganti ke tema malam"><svg class="ic ic-moon" aria-hidden="true"><use href="#i-moon"/></svg> <svg class="ic ic-sun" aria-hidden="true"><use href="#i-sun"/></svg></button>
+          <button class="primary" data-try="hero">Coba Notch <svg class="ic ic-arrow-up-right" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></button>
+          <button id="menu" class="circle" aria-label="Menu navigasi" aria-expanded="false" aria-controls="nav"><svg class="ic ic-menu" aria-hidden="true"><use href="#i-menu"/></svg> <svg class="ic ic-x" aria-hidden="true"><use href="#i-x"/></svg></button>
+        </div>
+      </header>
+      <div class="cloud-light"></div>
+      <div class="hero-content">
+        <div class="intro">
+          <button class="platform data-github" type="button" aria-haspopup="dialog" aria-controls="statistik" title="Lihat statistik GitHub">
+            <span class="windows" aria-hidden="true"></span>Windows 11 x64<span class="pemisah"></span>
+            <span><b data-total>27</b> unduhan</span><span class="arsip" hidden>tersimpan</span><svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+          </button>
+          <h1 id="title">Bara <span>&amp;</span> Kilat</h1>
+          <p>Jam, musik, dan agenda di satu notch interaktif.<span class="break"></span> <a class="pintas-menu" href="#atur-menu">Pilih sendiri menu yang kamu butuhkan.</a></p>
+          <div class="aksi-utama">
+            <a id="unduh-utama" data-installer href="https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest/download/Bara-Kilat-Setup.exe" rel="noreferrer" class="ambil" title="Unduh installer Windows terbaru dari GitHub"><svg class="ic" aria-hidden="true"><use href="#i-unduh"/></svg>Unduh Gratis</a>
+            <a class="bintangi" href="https://github.com/luzwaredigigoods-dot/Bara-Kilat" target="_blank" rel="noopener noreferrer" title="Buka repo Bara-Kilat lalu klik Star di kanan atas">
+              <svg class="ic" aria-hidden="true"><use href="#i-star"/></svg><span>Star<span class="nama-github"> di GitHub</span></span><b data-bintang>0</b><span class="sr"> bintang di GitHub, buka repositori</span>
+            </a>
+            <a class="traktir" href="https://sociabuzz.com/luzvicode/tribe" target="_blank" rel="noopener noreferrer" title="Dukungan sukarela untuk Luz ViCode Studio lewat SociaBuzz"><svg class="ic" aria-hidden="true"><use href="#i-dukung"/></svg>Traktir<span class="sr"> Bara &amp; Kilat di SociaBuzz</span></a>
+          </div>
+        </div>
+        <div class="friends">
+          <button class="friend bara" data-friend="bara" aria-label="Sapa Bara, maskot Claude Code">
+            <span class="flying"><span class="avatar"></span></span>
+            <span class="scribble" aria-hidden="true">Bara
+              <svg viewBox="0 0 80 55"><path d="M4 43C25 54 63 45 71 7M57 14 72 5l3 16"/></svg>
+            </span>
+            <span class="bubble" aria-hidden="true"></span>
+          </button>
+          <button class="friend kilat" data-friend="kilat" aria-label="Sapa Kilat, maskot Codex">
+            <span class="flying"><span class="avatar"></span></span>
+            <span class="scribble" aria-hidden="true">Kilat
+              <svg viewBox="0 0 80 55"><path d="M4 43C25 54 63 45 71 7M57 14 72 5l3 16"/></svg>
+            </span>
+            <span class="bubble" aria-hidden="true"></span>
+          </button>
+          <div class="confetti" aria-hidden="true"></div>
+        </div>
+        <div id="percobaan" class="playground" aria-label="Pratinjau notch interaktif" role="group">
+          <div class="quick-wrap">
+            <div class="island" data-mode="jam">
+              <iframe id="mini" name="pratinjau" title="Pratinjau notch" aria-hidden="true" inert tabindex="-1" sandbox="allow-scripts" referrerpolicy="no-referrer"></iframe>
+              <button class="quick" data-try="hero" aria-label="Buka demo notch" title="Buka demo notch"></button>
+            </div>
+            <button class="quick-tip" data-try="hero" aria-label="Klik untuk membuka notch">
+              <svg viewBox="0 0 67 42" aria-hidden="true"><path d="M63 5C58 31 33 40 5 26m12-6L4 26l10 12"/></svg>
+              Klik aku!
+            </button>
+          </div>
+          <div class="quick-tabs" role="group" aria-label="Pilihan tampilan notch">
+            <button data-mode="jam" aria-pressed="true"><svg class="ic" aria-hidden="true"><use href="#i-clock-3"/></svg> <span>Jam</span></button>
+            <button data-mode="musik" aria-pressed="false"><svg class="ic ic-music-2" aria-hidden="true"><use href="#i-music-2"/></svg> Musik</button>
+            <button data-mode="cuaca" aria-pressed="false"><svg class="ic ic-cloud-sun" aria-hidden="true"><use href="#i-cloud-sun"/></svg> Cuaca</button>
+            <button data-mode="tidur" aria-pressed="false"><svg class="ic ic-moon-star" aria-hidden="true"><use href="#i-moon-star"/></svg> Tidur</button>
+            <button data-mode="agen" aria-pressed="false"><svg class="ic ic-bot" aria-hidden="true"><use href="#i-bot"/></svg> Agen AI</button>
+          </div>
+          <span role="status" class="sr" id="feedback"></span>
+        </div>
+      </div>
+      <div class="bottomcue">
+        <a href="#fitur">Jelajahi fitur <svg class="ic ic-chevrons-down" aria-hidden="true"><use href="#i-chevrons-down"/></svg></a>
+      </div>
+      <button class="tombol-bunyi suara-depan circle" type="button" aria-pressed="true" title="Bisukan suara maskot dan latar" aria-label="Bisukan suara maskot dan latar"><svg class="ic ic-volume-2" aria-hidden="true"><use href="#i-volume-2"/></svg><svg class="ic ic-volume-x" aria-hidden="true"><use href="#i-volume-x"/></svg></button>
+      <button class="motion circle" aria-label="Jeda animasi" title="Jeda animasi"><svg class="ic ic-pause" aria-hidden="true"><use href="#i-pause"/></svg> <svg class="ic ic-play" aria-hidden="true"><use href="#i-play"/></svg></button>
+    </section>
+    <section class="feature-section wrap" id="fitur" aria-labelledby="features-title">
+      <div class="feature-copy">
+        <div class="eyebrow"><svg class="ic ic-layers" aria-hidden="true"><use href="#i-layers"/></svg> Notch sehari-hari</div>
+        <h2 id="features-title">Sesimpel yang<br> kamu mau.</h2>
+        <p>Putar musik saat belajar, cek agenda, atau pasang timer saat memasak. Kamu bisa pakai Bara &amp; Kilat tanpa coding dan tanpa akun AI.</p>
+        <div class="cara-menu">
+          <h3>Cuma mau jam dan maskot?</h3>
+          <p>Buka <strong>Pengaturan → Tampilan → Atur menu</strong>. Di <strong>Menu tersembunyi</strong>, ketuk fitur yang tidak kamu pakai. Ketuk lagi untuk mengembalikannya.</p>
+          <div class="coba-pilihan">
+            <a class="panggil-menu" href="#atur-menu">Coba atur menu <svg class="ic" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+            <button type="button" data-menu-demo="minimal">Coba notch saja</button>
+          </div>
+        </div>
+        <div class="feature-list" aria-label="Fitur interaktif" role="group">
+          <button class="feature" data-select="musik" aria-pressed="true"><svg class="ic ic-music-2" aria-hidden="true"><use href="#i-music-2"/></svg><span><b>Kontrol musik</b><small>Putar, jeda, atau ganti lagu langsung dari notch.</small></span><svg class="ic ic-chevron-right" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+          <button class="feature" data-select="cuaca" aria-pressed="false"><svg class="ic ic-cloud-sun" aria-hidden="true"><use href="#i-cloud-sun"/></svg><span><b>Cuaca</b><small>Bara dan Kilat berbagi payung saat hujan turun.</small></span><svg class="ic ic-chevron-right" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+          <button class="feature" data-select="timer" aria-pressed="false"><svg class="ic ic-timer" aria-hidden="true"><use href="#i-timer"/></svg><span><b>Timer fokus</b><small>Atur waktu fokus atau coba hitung mundur lewat menu Animasi.</small></span><svg class="ic ic-chevron-right" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+        </div>
+      </div>
+      <div class="desk-slot">
+        <section id="desktop" class="desktop sky" aria-label="Demo interaktif Bara dan Kilat" data-position="atas">
+          <div class="area-notch">
+            <iframe id="real-app" name="aplikasi" title="Notch Bara dan Kilat untuk Windows" sandbox="allow-scripts allow-forms" allow="autoplay 'src'" referrerpolicy="no-referrer"></iframe>
+          </div>
+          <div class="langit-demo">
+           <div class="bar-demo">
+            <div class="cap-demo">
+              <img src="assets/logo.svg" alt="" width="36" height="38">
+              <div><b>Bara &amp; Kilat</b><small>Demo 2.0.1 · Data contoh</small></div>
+            </div>
+            <div class="tools" role="group" aria-label="Kontrol simulasi">
+              <button class="lipat" aria-label="Buka menu notch" title="Buka menu notch"><svg class="ic ic-panel-top" aria-hidden="true"><use href="#i-panel-top"/></svg><span>Buka menu</span><svg class="coretan" viewBox="0 0 64 38" aria-hidden="true"><path d="M3 33Q42 40 59 5M40 10Q51 9 60 4Q57 16 61 22"/></svg></button>
+              <button class="lihat-langit" aria-label="Sembunyikan panduan" title="Sembunyikan panduan" aria-controls="panduan-layar panduan-saku" aria-expanded="true">
+                <svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12Q6 4.8 12 4.8T22 12Q18 19.2 12 19.2T2 12Z"/><circle cx="12" cy="12" r="3.2"/><path class="coret" d="M3 3 21 21"/></svg>
+              </button>
+              <label class="choice pick-panel" title="Pilih fitur"><svg class="ic ic-layout-grid" aria-hidden="true"><use href="#i-layout-grid"/></svg><span>Fitur</span><svg class="ic ic-chevron-down" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+                <select id="fitur-demo" aria-label="Pilih fitur notch">
+                  <option value="">Buka fitur</option>
+                  <option value="pintu">Menu utama</option>
+                  <optgroup label="Ruang kerja">
+                    <option value="asisten">Asisten demo</option>
+                    <option value="agen">Claude Code &amp; Codex</option>
+                    <option value="todo">Tugas</option>
+                    <option value="agenda">Agenda</option>
+                    <option value="catatan">Catatan</option>
+                    <option value="catatan:clipboard">Clipboard</option>
+                    <option value="musik">Musik</option>
+                    <option value="rak">Rak aplikasi</option>
+                    <option value="cuaca">Cuaca</option>
+                    <option value="salat">Waktu salat</option>
+                  </optgroup>
+                  <optgroup label="Alat">
+                    <option value="alat:timer">Timer</option>
+                    <option value="alat:alarm">Alarm</option>
+                    <option value="alat:stopwatch">Stopwatch</option>
+                    <option value="alat:kalkulator">Kalkulator</option>
+                    <option value="alat:kurs">Kurs</option>
+                  </optgroup>
+                  <optgroup label="Sistem">
+                    <option value="kabar">Notifikasi</option>
+                    <option value="kontrol">Kontrol cepat</option>
+                    <option value="pengaturan:tampilan">Pengaturan</option>
+                    <option value="pengaturan:menu">Atur menu</option>
+                  </optgroup>
+                </select>
+              </label>
+              <label class="choice pick-action" title="Coba animasi dan peristiwa"><svg class="ic ic-sparkles" aria-hidden="true"><use href="#i-sparkles"/></svg><span>Animasi</span><svg class="ic ic-chevron-down" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+                <select id="aksi-demo" aria-label="Coba animasi dan peristiwa">
+                  <option value="">Coba animasi</option>
+                  <optgroup label="Sapaan pembuka">
+                    <option value="pembuka:orbit">Orbit</option>
+                    <option value="pembuka:tos">Tos</option>
+                    <option value="pembuka:pacu">Pacu</option>
+                  </optgroup>
+                  <optgroup label="Bara dan Kilat">
+                    <option value="sesi:bara:selesai">Bara selesai satu sesi</option><option value="sesi:bara:lanjut">Bara lanjut bekerja</option><option value="sesi:kilat:selesai">Kilat selesai satu sesi</option><option value="sesi:kilat:lanjut">Kilat lanjut bekerja</option>
+                <option value="agen:duet:mulai">Mulai bersama</option>
+                    <option value="agen:duet:izin">Menunggu izin bersama</option>
+                    <option value="agen:duet:selesai">Selesai bersama</option>
+                    <option value="agen:duet:gagal">Gagal bersama</option>
+                    <option value="agen:bara:mulai">Bara bekerja</option>
+                    <option value="agen:bara:selesai">Bara selesai</option>
+                    <option value="agen:bara:gagal">Bara gagal</option>
+                    <option value="agen:kilat:mulai">Kilat bekerja</option>
+                    <option value="agen:kilat:selesai">Kilat selesai</option>
+                    <option value="agen:kilat:gagal">Kilat gagal</option>
+                  </optgroup>
+                  <optgroup label="Kartu interaktif">
+                    <option value="izin:bara">Izin Claude Code</option>
+                    <option value="izin:kilat">Izin Codex</option>
+                    <option value="tanya:kilat">Tanya Kilat</option>
+                    <option value="tanya:bara">Tanya Bara</option>
+                    <option value="kabar">Notifikasi masuk</option>
+                    <option value="kabar:pesan">Pesan WhatsApp</option>
+                    <option value="kabar:kilat">Kabar dari Kilat</option>
+                  </optgroup>
+                  <optgroup label="Sepanjang hari">
+                    <option value="hujan:gerimis">Gerimis</option>
+                    <option value="hujan:hujan">Hujan</option>
+                    <option value="hujan:petir">Hujan petir</option>
+                    <option value="salatPra">Menjelang salat</option>
+                    <option value="salat">Waktu Maghrib</option>
+                    <option value="timer">Timer 6 detik</option>
+                    <option value="tidur">Tidur</option>
+                    <option value="bangun">Bangun</option>
+                  </optgroup>
+                  <option value="jam">Kembali ke jam</option>
+                </select>
+              </label>
+              <label class="choice pick-position" title="Pindahkan notch"><svg class="ic ic-move" aria-hidden="true"><use href="#i-move"/></svg><span>Posisi</span><svg class="ic ic-chevron-down" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+                <select id="posisi-demo" aria-label="Posisi notch">
+                  <option value="atas">Tepi atas</option>
+                  <option value="kiri">Tepi kiri</option>
+                  <option value="kanan">Tepi kanan</option>
+                  <option value="bawah">Tepi bawah</option>
+                  <option value="bebas">Bebas</option>
+                  <option value="penuh">Layar penuh Windows</option>
+                </select>
+              </label>
+              <span class="split"></span>
+              <button class="tombol-bunyi suara-demo" type="button" aria-pressed="true" title="Bisukan suara maskot dan latar" aria-label="Bisukan suara maskot dan latar"><svg class="ic ic-volume-2" aria-hidden="true"><use href="#i-volume-2"/></svg><svg class="ic ic-volume-x" aria-hidden="true"><use href="#i-volume-x"/></svg></button>
+              <button id="audio" aria-label="Pilih berkas audio lokal" title="Pilih berkas audio lokal"><svg class="ic ic-file-music" aria-hidden="true"><use href="#i-file-music"/></svg></button>
+              <input type="file" accept="audio/*" id="local-files" hidden multiple>
+              <button class="night" aria-label="Ganti suasana" title="Ganti suasana"><svg class="ic ic-sun" aria-hidden="true"><use href="#i-sun"/></svg> <svg class="ic ic-moon" aria-hidden="true"><use href="#i-moon"/></svg></button>
+              <a id="unduh-demo" data-installer class="unduh-demo" href="https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest/download/Bara-Kilat-Setup.exe" rel="noreferrer" title="Unduh installer Windows terbaru" aria-label="Unduh installer Windows terbaru"><svg class="ic" aria-hidden="true"><use href="#i-unduh"/></svg><span>Unduh</span></a>
+              <button class="reset" aria-label="Kembali ke jam dan hentikan simulasi" title="Kembali ke jam dan hentikan simulasi"><svg class="ic ic-rotate-ccw" aria-hidden="true"><use href="#i-rotate-ccw"/></svg></button>
+              <button class="full" aria-label="Buka panduan interaktif layar penuh" title="Buka panduan interaktif"><svg class="ic ic-maximize-2" aria-hidden="true"><use href="#i-maximize-2"/></svg><span>Panduan</span></button>
+              <button class="close-demo" aria-label="Tutup demo" title="Tutup demo (Esc)"><svg class="ic ic-x" aria-hidden="true"><use href="#i-x"/></svg></button>
+            </div>
+           </div>
+           <div class="peta-demo" id="panduan-layar">
+            <div class="isi-peta">
+              <div class="judul-peta">
+                <button class="kawan bara" data-sapa="bara" aria-label="Coba Bara bekerja" title="Coba Bara bekerja"><span class="flying"><span class="avatar"></span></span></button>
+                <div class="judul-isi">
+                  <h2 id="nama-peta">Mau coba apa?</h2>
+                  <div class="info-demo" role="status"><span id="hint"></span>
+                    <button id="ulang-bunyi" hidden><svg class="ic ic-volume-2" aria-hidden="true"><use href="#i-volume-2"/></svg> Putar pembuka dengan suara</button>
+                  </div>
+                </div>
+                <button class="kawan kilat" data-sapa="kilat" aria-label="Coba Kilat bekerja" title="Coba Kilat bekerja"><span class="flying"><span class="avatar"></span></span></button>
+              </div>
+              <div class="jenis-peta" role="group" aria-label="Pilih simulasi">
+                <button data-kelompok="panduan" aria-pressed="true"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg>Panduan</button>
+                <button data-kelompok="fitur" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-layout-grid"/></svg>Fitur</button>
+                <button data-kelompok="animasi" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-sparkles"/></svg>Animasi</button>
+                <button data-kelompok="posisi" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-move"/></svg>Posisi</button>
+              </div>
+              <div class="jalur-peta" id="jalur" role="group" aria-labelledby="nama-peta"></div>
+              <button type="button" class="pulihkan-menu" data-menu-demo="semua" hidden><svg class="ic" aria-hidden="true"><use href="#i-rotate-ccw"/></svg>Tampilkan semua menu</button>
+              <div class="data-info">Demo v2.0.1 <i></i> Data contoh <i></i> Perubahan hilang saat dimuat ulang</div>
+            </div>
+           </div>
+           <aside class="saku-demo" id="panduan-saku" aria-label="Panduan simulasi aktif" hidden>
+             <button class="kembali-peta"><svg class="ic ic-layers" aria-hidden="true"><use href="#i-layers"/></svg> Semua simulasi</button>
+             <div class="aktif-demo" aria-live="polite" aria-atomic="true">
+               <small id="nomor-aktif"></small><h3 id="nama-aktif"></h3><p id="petunjuk-aktif"></p>
+             </div>
+             <div class="alur-demo"></div>
+             <button type="button" class="pulihkan-menu" data-menu-demo="semua" hidden><svg class="ic" aria-hidden="true"><use href="#i-rotate-ccw"/></svg>Tampilkan semua menu</button>
+           </aside>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="mascots" id="maskot" aria-labelledby="mascot-title">
+      <div class="wrap">
+        <div class="eyebrow"><svg class="ic ic-sparkles" aria-hidden="true"><use href="#i-sparkles"/></svg> Maskot</div>
+        <h2 id="mascot-title">Kenalan dengan mereka.</h2>
+        <p class="mascot-lead">Bara membawa api, Kilat membawa listrik. Pilih gaya sapaan mereka saat aplikasi dibuka.</p>
+        <div class="duet">
+          <div class="bio orange">
+            <div class="portrait bara"><span class="avatar"></span></div>
+            <div><h3>Bara</h3><p>Teman Claude Code. Percikan apinya berubah jadi medali saat tugas selesai.</p>
+            <button data-solo="bara"><svg class="ic ic-circle-play" aria-hidden="true"><use href="#i-circle-play"/></svg> Lihat aksi Bara</button></div>
+          </div>
+          <div class="showcase">
+            <div class="theater">
+              <canvas id="opening" width="1024" height="480" aria-label="Animasi pembuka Orbit"></canvas>
+              <button class="tombol-bunyi suara-galeri" type="button" aria-pressed="true" title="Bisukan suara maskot dan latar" aria-label="Bisukan suara maskot dan latar"><svg class="ic ic-volume-2" aria-hidden="true"><use href="#i-volume-2"/></svg><svg class="ic ic-volume-x" aria-hidden="true"><use href="#i-volume-x"/></svg></button>
+              <button class="replay" aria-label="Putar ulang animasi" title="Putar ulang animasi"><svg class="ic ic-rotate-ccw" aria-hidden="true"><use href="#i-rotate-ccw"/></svg></button>
+            </div>
+            <div class="acts" role="group" aria-label="Animasi pembuka">
+              <button data-show="orbit" aria-pressed="true"><svg class="ic ic-orbit" aria-hidden="true"><use href="#i-orbit"/></svg> Orbit</button>
+              <button data-show="tos" aria-pressed="false"><svg class="ic ic-hand" aria-hidden="true"><use href="#i-hand"/></svg> Tos</button>
+              <button data-show="pacu" aria-pressed="false"><svg class="ic ic-zap" aria-hidden="true"><use href="#i-zap"/></svg> Pacu</button>
+            </div>
+          </div>
+          <div class="bio violet">
+            <div class="portrait kilat"><span class="avatar"></span></div>
+            <div><h3>Kilat</h3><p>Teman Codex. Satu sambaran petir menyalakan tanda centang saat tugas selesai.</p>
+            <button data-solo="kilat"><svg class="ic ic-circle-play" aria-hidden="true"><use href="#i-circle-play"/></svg> Lihat aksi Kilat</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="instalasi wrap" id="instalasi" aria-labelledby="judul-instal">
+      <div class="berkas">
+        <div class="eyebrow"><span class="windows" aria-hidden="true"></span> Windows 11 x64</div>
+        <h2 id="judul-instal">Pasang di Windows.</h2>
+        <p class="pengantar">Pilih installer atau ZIP portable. Keduanya gratis.</p>
+        <div class="paket">
+          <details class="baru-201"><summary>Yang baru di 2.0.1</summary><p>Bara dan Kilat memberi kabar dan merayakan setiap sesi yang selesai, meski sesi lain masih aktif. Saat sesi itu dilanjutkan, animasi selesainya berhenti. Tema Gulungan kini memakai pola kayu dan kertas dari CSS.</p><a href="#demo" id="coba-sesi">Coba dua sesi di demo ↗</a></details>
+          <div class="pilih-paket" role="group" aria-label="Jenis unduhan">
+            <button type="button" data-paket="exe" aria-pressed="true">Installer</button>
+            <button type="button" data-paket="zip" aria-pressed="false">ZIP portable</button>
+          </div>
+          <div class="nama-paket">
+            <img src="assets/logo.svg" alt="" width="38" height="38">
+            <div><b id="nama-berkas">Bara-Kilat-Setup.exe</b><small><span data-versi>v2.0.1</span> · <span id="ukuran-berkas">193,7 MB</span> · Windows x64</small></div>
+          </div>
+          <p id="info-paket" role="status">Installer selalu mengikuti rilis terbaru. Acuan pemeriksaan lokal v2.0.1.</p>
+          <div class="catatan-windows" id="catatan-windows">
+            <svg class="ic" aria-hidden="true"><use href="#i-lindung"/></svg>
+            <div><b id="status-sertifikat">Penerbit belum terverifikasi</b>
+              <p id="pesan-sertifikat">Kami sedang menyiapkan sertifikat untuk menandatangani aplikasi. Versi 2.0.1 belum ditandatangani, jadi Windows SmartScreen bisa menampilkan peringatan.</p></div>
+          </div>
+          <a class="ambil tautan-paket" id="unduh-paket" href="https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest/download/Bara-Kilat-Setup.exe" aria-describedby="catatan-windows" rel="noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-unduh"/></svg><span>Unduh installer gratis</span></a>
+          <a class="lihat-rilis" href="https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest" target="_blank" rel="noopener noreferrer">Rilis terbaru di GitHub <svg class="ic" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        </div>
+      </div>
+      <ol class="petunjuk">
+        <li>
+          <h3>Periksa unduhanmu</h3>
+          <p>Unduh dari <a id="sumber-paket" href="https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest" target="_blank" rel="noopener noreferrer">rilis resmi Bara-Kilat</a>. Sebelum membuka berkas, cocokkan SHA-256 dengan versi yang kamu pilih.</p>
+          <div class="periksa">
+            <button class="cek-lokal" id="pilih-berkas" type="button" aria-describedby="privasi-berkas"><svg class="ic" aria-hidden="true"><use href="#i-berkas"/></svg>Pilih berkas untuk dicek</button>
+            <input id="cek-berkas" type="file" accept=".exe" hidden>
+            <small id="privasi-berkas">Diperiksa di perangkatmu tanpa diunggah.</small>
+          </div>
+          <p id="hasil-cek" role="status" hidden></p>
+          <details class="manual">
+            <summary>Lihat SHA-256 dan cara cek manual <svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+            <div>
+              <p>Di folder unduhan, buka PowerShell dan jalankan perintah ini.</p>
+              <code id="perintah-hash">Get-FileHash -Algorithm SHA256 -LiteralPath '.\Bara-Kilat-Setup.exe'</code>
+              <p>Bandingkan hasilnya dengan nilai dari GitHub untuk <span data-versi>v2.0.1</span>. Jika satu karakter saja berbeda, jangan buka berkas.</p>
+              <code id="nilai-hash"></code>
+              <p>Kecocokan hanya memastikan isi berkas sama. Untuk memeriksa tanda tangan daftar berkas dengan kunci tepercaya, ikuti <a href="https://github.com/luzwaredigigoods-dot/Bara-Kilat/blob/main/VERIFIKASI.md" target="_blank" rel="noopener noreferrer">panduan verifikasi</a>.</p>
+            </div>
+          </details>
+        </li>
+        <li>
+          <h3 id="judul-langkah">Jalankan installer</h3>
+          <p id="buka-paket">Tutup versi lama lewat ikon di dekat jam Windows. Setelah berkas cocok, buka <b>Bara-Kilat-Setup.exe</b> sebagai pengguna biasa dan ikuti petunjuknya.</p>
+          <p>Jika muncul “Windows protected your PC”, pilih <b>Info selengkapnya</b> (More info). Periksa nama aplikasi. Windows mungkin menampilkan “Unknown publisher”.</p>
+          <p>Pilih <b>Tetap jalankan</b> (Run anyway) hanya jika tersedia, berkas cocok, dan kamu yakin dengan sumber serta penerbitnya. Jika ragu, ada ancaman, atau Windows memblokir aplikasi, hentikan instalasi. Biarkan perlindungan Windows aktif.</p>
+        </li>
+        <li>
+          <h3>Buka notch</h3>
+          <p>Arahkan kursor ke tepi atas layar atau tekan <span class="pintasan-bk"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>B</kbd></span> untuk membuka panel.</p>
+        </li>
+      </ol>
+    </section>
+    <section class="faq wrap" id="faq" aria-labelledby="faq-title">
+      <div class="faq-intro">
+        <div class="eyebrow"><svg class="ic ic-message-circle-question-mark" aria-hidden="true"><use href="#i-message-circle-question-mark"/></svg> FAQ</div>
+        <h2 id="faq-title">Masih penasaran?</h2>
+        <button class="primary" data-try="hero">Coba Notch <svg class="ic ic-arrow-up-right" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></button>
+      </div>
+      <div class="answers">
+        <details open><summary>Apa itu Bara &amp; Kilat? <svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Bara &amp; Kilat adalah notch interaktif di tepi layar Windows. Kamu bisa melihat jam, mencatat ide, mengatur timer, mengontrol musik, atau memeriksa cuaca dan agenda. Kalau kamu memakai Claude Code atau Codex, kedua maskot juga bisa menemani saat agen bekerja.</p>
+        </details>
+        <details><summary>Bisa pakai notch saja tanpa coding? <svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Bisa. Buka <b>Pengaturan → Tampilan → Atur menu → Menu tersembunyi</b>. Ketuk <b>Agen</b> dan <b>Asisten</b> untuk menyembunyikan menu AI. Pilih semua nama di baris itu jika kamu hanya ingin notch dan maskot. Pengaturan dan Notifikasi tetap tersedia.</p>
+          <p>Ketuk lagi nama yang ditandai untuk menampilkannya. Di <b>Urutan menu</b>, ketuk nama untuk menggesernya ke kiri. Catatan dan Clipboard mengikuti satu pilihan. <a href="#atur-menu">Coba di demo</a>.</p>
+          <p>Menyembunyikan ikon hanya mengubah tampilan menu. Jika kamu juga ingin mematikan pemantauan lokal, buka <b>Pengaturan → Agen → Pilihan agen</b>, lalu matikan <b>Ikuti aktivitas agen</b>.</p>
+        </details>
+        <details><summary>Apakah perlu memberi bintang atau donasi? <svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Semua fitur gratis untuk keperluan pribadi maupun pekerjaan. Jika suka, buka <a href="https://github.com/luzwaredigigoods-dot/Bara-Kilat" target="_blank" rel="noopener noreferrer">Bara-Kilat di GitHub</a> lalu klik Star. Tombol Traktir membuka <a href="https://sociabuzz.com/luzvicode/tribe" target="_blank" rel="noopener noreferrer">SociaBuzz milik Luz ViCode Studio</a> untuk dukungan sukarela.</p>
+        </details>
+        <details><summary>Kenapa Windows bisa menampilkan peringatan? <svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Microsoft Defender SmartScreen mempertimbangkan reputasi berkas dan penerbit. Ikuti <a href="#instalasi">panduan instalasi</a> untuk memeriksa berkas. Bila Windows memblokir aplikasi atau kamu belum yakin, hentikan instalasi. <a href="https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation" target="_blank" rel="noopener noreferrer">Baca penjelasan Microsoft</a>.</p>
+        </details>
+        <details><summary>Bisa dicoba dari ponsel? <svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Bisa. Ketuk Coba Notch di browser ponsel atau komputer. Aplikasi desktop dirancang untuk Windows 11 x64.</p>
+        </details>
+        <details><summary>Bagaimana cara mendengar suara maskot dan latar? <svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Klik Coba Notch, lalu pilih Cuaca &amp; istirahat di Panduan. Dengarkan hujan dan guntur, jangkrik saat kedua maskot tidur, atau kicau burung saat mereka bangun. Suara latar mengecil saat maskot bersuara. Ikon pengeras suara mengatur keduanya. Untuk mengubah volume, buka Pengaturan lalu Notifikasi.</p>
+        </details>
+        <details><summary>Apakah demo terhubung ke akun saya? <svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Demo memakai antarmuka v2.0.1. Kontrol Windows, pembaruan, notifikasi, asisten, agen, cuaca, kurs, dan jadwal salat memakai data simulasi. Tugas, catatan, agenda, timer, dan pengaturan bisa kamu ubah sampai halaman dimuat ulang. Pilih berkas audio untuk memutarnya secara lokal tanpa mengunggahnya. Tidak perlu login.</p>
+        </details>
+        <details><summary>Kapan Bara dan Kilat tidur? <svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Dalam aplikasi, keduanya tidur setelah komputer tidak dipakai selama 10 menit dan tidak ada agen yang bekerja atau menunggu izin. Mereka menyapamu saat kamu kembali.</p>
+        </details>
+        <details><summary>Bagaimana saat bermain game atau menonton film? <svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Saat Windows mendeteksi tampilan layar penuh, notch yang menempel menyisakan garis tipis di atas layar. Jingga menunjukkan aktivitas Bara dan ungu menunjukkan Kilat. Arahkan kursor ke tepi atas untuk membuka panel. Beberapa game layar penuh eksklusif bisa menutupi panel.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="#beranda" aria-label="Bara &amp; Kilat, beranda"><img src="assets/logo.svg" alt="" width="34" height="36">Bara &amp; Kilat</a>
+      <span>Windows 11 x64 · Demo v2.0.1 · <a href="lisensi.txt" target="_blank" rel="noopener noreferrer">Lisensi &amp; privasi</a></span>
+      <button type="button" class="data-github ringkas" aria-haspopup="dialog" aria-controls="statistik"><b data-total>27</b> unduhan · <b data-bintang>0</b> bintang <svg class="ic" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+      <a class="back" href="#beranda">Ke atas <svg class="ic ic-arrow-up" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+    </div>
+  </footer>
+
+  <dialog id="statistik" aria-labelledby="judul-statistik">
+    <div class="kepala-stat">
+      <div><p class="eyebrow">GitHub · Bara-Kilat</p><h2 id="judul-statistik">Statistik unduhan</h2></div>
+      <form method="dialog"><button class="circle" aria-label="Tutup statistik" autofocus><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></form>
+    </div>
+    <div class="total-stat">
+      <div><strong data-total>27</strong> unduhan aplikasi</div>
+      <div><strong data-bintang>0</strong> bintang</div>
+    </div>
+    <table aria-label="Unduhan per rilis stabil"><thead><tr><th scope="col">Versi</th><th scope="col">Installer</th><th scope="col">ZIP</th><th scope="col">Total</th></tr></thead><tbody id="baris-rilis"></tbody></table>
+    <p class="arti-stat">Hitungan mencakup unduhan ulang dan pembaruan dari rilis stabil. Jumlah pengguna unik bisa berbeda. Berkas pendukung dikecualikan.</p>
+    <div class="waktu-stat"><div><span id="info-stat" role="status"></span><time id="waktu-stat"></time></div><button id="ulang-stat" type="button"><svg class="ic" aria-hidden="true"><use href="#i-rotate-ccw"/></svg>Perbarui</button></div>
+    <p class="kaki-stat">Saat halaman aktif, angka diperbarui tiap 15 menit dari <a href="https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a> dan <a href="https://github.com/luzwaredigigoods-dot/Bara-Kilat" target="_blank" rel="noopener noreferrer">repo publik</a>.</p>
+  </dialog>
+</body>
+</html>
