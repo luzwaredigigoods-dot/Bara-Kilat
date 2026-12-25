@@ -1,6 +1,6 @@
 # Bara & Kilat
 
-**[2.0.1](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/tag/v2.0.1) · Windows 11 x64** · Bahasa Indonesia / English · Luzware Digital Goods
+**[2.0.2](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/tag/v2.0.2) · Windows 11 x64** · Bahasa Indonesia / English · Luzware Digital Goods
 
 [Unduh pemasang Windows / Download Windows Setup](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest/download/Bara-Kilat-Setup.exe) · [ZIP portable dan checksum / Portable ZIP and checksums](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest) · [Riwayat / Changelog](CHANGELOG.md)
 

@@ -1,5 +1,19 @@
 # Riwayat perubahan / Changelog
 
+## [2.0.2](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/tag/v2.0.2)
+
+### Bahasa Indonesia
+
+- Kartu pertanyaan tugas mendukung jawaban ketik hingga 500 karakter, pilihan tunggal atau jamak, dan catatan tambahan.
+- Di sesi baru, Kilat mendukung pertanyaan tanpa opsi melalui tanya_kilat. Bara menerima teks pada kartu AskUserQuestion yang diteruskan oleh Claude Code.
+- Jawaban tugas tidak memberikan izin tindakan. Pertanyaan bawaan yang tidak diteruskan tetap dijawab di aplikasi agen. Jangan masukkan rahasia ke kolom jawaban.
+
+### English
+
+- Task cards support typed replies up to 500 characters, single or multiple choices, and additional notes.
+- In new sessions, Kilat accepts open questions via tanya_kilat. Bara accepts text on AskUserQuestion cards forwarded by Claude Code.
+- Replies do not authorize actions. Answer prompts that are not forwarded in the original agent app. Keep secrets out of replies.
+
 ## [2.0.1](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/tag/v2.0.1)
 
 ### Bahasa Indonesia
