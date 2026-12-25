@@ -1,0 +1,95 @@
+name: Guarded Bara & Kilat website
+on:
+  push:
+    branches: [gh-pages]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: bara-kilat-pages
+  cancel-in-progress: false
+jobs:
+  validate:
+    if: github.ref == 'refs/heads/gh-pages'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    outputs:
+      mode: ${{ steps.mode.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check cache-safe names, SRI and prior assets
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: python3 tools/web_asset_guard.py check --previous "$BEFORE"
+      - name: Prepare browser test
+        run: npm install --prefix "$RUNNER_TEMP/bk-browser" --ignore-scripts --no-audit --no-fund playwright@1.56.1
+      - name: Test actual Chrome layouts and download dialog
+        env:
+          PLAYWRIGHT_MODULE: ${{ runner.temp }}/bk-browser/node_modules/playwright
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/bk-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node tools/web_smoke.cjs http://127.0.0.1:8765/
+      - name: Read Pages publishing mode
+        id: mode
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: echo "mode=$(gh api "repos/$REPO/pages" --jq '.build_type')" >> "$GITHUB_OUTPUT"
+      - name: Prepare site only
+        if: steps.mode.outputs.mode == 'workflow'
+        run: |
+          mkdir -p "$RUNNER_TEMP/bk-site"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/bk-site" --exclude=.github --exclude=tools --exclude=WEB-PUBLISH-SOP.md --exclude=AGENTS.md
+      - uses: actions/upload-pages-artifact@v4
+        if: steps.mode.outputs.mode == 'workflow'
+        with:
+          path: ${{ runner.temp }}/bk-site
+  deploy:
+    if: needs.validate.outputs.mode == 'workflow'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy validated site
+        id: deployment
+        uses: actions/deploy-pages@v4
+  verify-live:
+    needs: deploy
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Wait for exact deployed HTML
+        env:
+          LIVE: ${{ needs.deploy.outputs.url }}
+        run: |
+          for i in {1..18}; do
+            curl -fsS "${LIVE}?rev=$GITHUB_SHA" -o "$RUNNER_TEMP/live.html" && cmp -s index.html "$RUNNER_TEMP/live.html" && exit 0
+            sleep 10
+          done
+          echo "Live HTML did not match deployed revision"; exit 1
+      - name: Test live Chrome from fresh cache
+        env:
+          PLAYWRIGHT_MODULE: ${{ runner.temp }}/bk-browser/node_modules/playwright
+          LIVE: ${{ needs.deploy.outputs.url }}
+        run: |
+          npm install --prefix "$RUNNER_TEMP/bk-browser" --ignore-scripts --no-audit --no-fund playwright@1.56.1
+          node tools/web_smoke.cjs "${LIVE}?rev=$GITHUB_SHA"
