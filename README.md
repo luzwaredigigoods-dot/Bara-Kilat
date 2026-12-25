@@ -1,4 +1,38 @@
-# Bara & Kilat
+<div align="center">
+  <a href="https://luzwaredigigoods-dot.github.io/Bara-Kilat/">
+    <img src="https://luzwaredigigoods-dot.github.io/Bara-Kilat/assets/bagikan.jpg" alt="Bara and Kilat, two animated Windows desktop companions" width="840">
+  </a>
+
+# Bara & Kilat — Free Dynamic Island-style Notch for Windows 11
+
+**Two little companions for vibe coding, AI coding agents, and a cleaner Windows desktop.**
+
+[**Download for Windows**](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest/download/Bara-Kilat-Setup.exe) · [**Try the interactive web demo**](https://luzwaredigigoods-dot.github.io/Bara-Kilat/) · [Instagram](https://www.instagram.com/bara_kilat_notch/) · [Report feedback](https://github.com/luzwaredigigoods-dot/Bara-Kilat/issues)
+
+Windows 11 x64 · Free for personal and professional use · English & Bahasa Indonesia
+
+</div>
+
+## A smarter notch for your desktop
+
+Bara & Kilat is an independent Dynamic Island-style Windows desktop widget, pairing animated companions with local **Claude Code and Codex workflow notifications**. Keep track of your coding agents while working in other apps, review questions and permission prompts for supported integrations, and get notified when a task finishes.
+
+- **Agentic notch:** separate activity and completion states for Claude Code (Bara) and Codex (Kilat), with supported questions and approval prompts.
+- **Cleaner desktop:** access minimized windows through the Mini Dock, keep frequent tools within reach, and reduce desktop clutter.
+- **Everyday controls:** music and media, clock, weather, calendar, prayer times, notes and timers.
+- **Flexible workflow:** use the notch without an AI account, or enable the relevant local agent integration by choice.
+- **Free downloads:** choose the Windows installer or the portable ZIP. Optional community support is never required.
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/luzwaredigigoods-dot/Bara-Kilat/main/media/demo-agents.gif" alt="Illustrated demonstration of two coding agents working, a Codex question, a Claude Code action approval, and a completed task" width="384">
+  <p><em>Feature illustration from the launch video (simulated workflow, not a live screen recording). <a href="https://luzwaredigigoods-dot.github.io/Bara-Kilat/">Explore the interactive demo.</a></em></p>
+</div>
+
+If Bara & Kilat helps your workflow, consider starring this repository so other Windows and AI coding users can discover it. Feedback is welcome through [GitHub Issues](https://github.com/luzwaredigigoods-dot/Bara-Kilat/issues).
+
+> Repositori ini adalah kanal distribusi resmi. Source code aplikasi tetap privat. / This is the official distribution repository; the application source code remains private. Bara & Kilat is not affiliated with Apple, Anthropic or OpenAI.
+
+## Getting started / Panduan instalasi
 
 **[2.0.2](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/tag/v2.0.2) · Windows 11 x64** · Bahasa Indonesia / English · Luzware Digital Goods
 
