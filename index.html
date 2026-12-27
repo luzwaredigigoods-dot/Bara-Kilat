@@ -7,13 +7,13 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#bde3ff">
   <title>Bara &amp; Kilat — Free Dynamic Island-style Notch for Windows 11</title>
-  <meta name="description" content="Bara &amp; Kilat: notch gratis bergaya Dynamic Island untuk Windows 11. Pantau Claude Code dan Codex, izin agen, Mini Dock, musik, dan agenda. Coba demo dan unduh gratis.">
+  <meta name="description" content="Bara &amp; Kilat, notch gratis bergaya Dynamic Island untuk Windows 11. Pantau sesi lokal Claude Code dan Codex, kelola musik dan agenda, atau coba demo.">
   <link rel="canonical" href="https://luzwaredigigoods-dot.github.io/Bara-Kilat/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="id_ID">
   <meta property="og:title" content="Bara &amp; Kilat — Free Dynamic Island-style Notch for Windows 11">
   <meta property="og:url" content="https://luzwaredigigoods-dot.github.io/Bara-Kilat/">
-  <meta property="og:description" content="Two animated Windows companions for Claude Code, Codex, agent notifications, Mini Dock, and a cleaner desktop. Free download and interactive demo.">
+  <meta property="og:description" content="Two animated Windows companions for local Claude Code and Codex sessions, agent notifications, Mini Dock, and a cleaner desktop. Free download and interactive demo.">
   <meta property="og:image" content="https://luzwaredigigoods-dot.github.io/Bara-Kilat/assets/bagikan.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -23,7 +23,7 @@
 
   <link rel="preload" as="image" href="assets/duo.webp">
   <link rel="stylesheet" href="gaya-a41442142617fdcf.css" integrity="sha384-fGg+FsNzusvnkg5pq8R0OVtjBFh62FEUaWgStQlZf2uGJkdjWeTv/L1nJ/Kk96mB">
-  <link rel="stylesheet" href="panel-0818aee8d8cff2ec.css" integrity="sha384-P5W35iqrnfpca9I0yME/NGdwF7TKB7iVIBPRaCwhSsfsqheThiy67xGLHc+slFph">
+  <link rel="stylesheet" href="panel-a9816835a0fcca11.css" integrity="sha384-FdMbABreix7OyEgA5yokhKk8/3G9meztwD/WoTz029i8KESUEfUuOnso3gCy8a/A">
   <script src="assets/adegan-aa7780d67faeefb8.js" integrity="sha384-2spBAQXE4ik1wlD6Be81J25urg3AC/9HOv0MOT01DmRyZjWDo93lg64QXVep18PE" defer></script>
   <script src="demo-f8b90deb2459f42e.js" integrity="sha384-x/6bFdv0OjCK88yQK8bRWg6hqMl3tL1QKXXJL8LoEpLKJHoMNYKbgsZk/A6xdJKJ" defer></script>
 </head>
@@ -167,7 +167,8 @@
             <span><b data-total>27</b> unduhan</span><span class="arsip" hidden>tersimpan</span><svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg>
           </button>
           <h1 id="title">Bara <span>&amp;</span> Kilat</h1>
-          <p>Jam, musik, dan agenda di satu notch interaktif.<span class="break"></span> <a class="pintas-menu" href="#atur-menu">Pilih sendiri menu yang kamu butuhkan.</a></p>
+          <p class="intro-harian">Jam, musik, dan agenda di satu notch interaktif.<span class="break"></span> <a class="pintas-menu" href="#atur-menu">Pilih sendiri menu yang kamu butuhkan.</a></p>
+          <p class="intro-agen" id="info-sesi">Hanya sesi lokal yang terdeteksi dengan andal.<span class="break"></span> <a class="pintas-menu" href="#aktivitas-agen">Apa yang dimaksud sesi lokal?</a></p>
           <div class="aksi-utama">
             <a id="unduh-utama" data-installer href="https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest/download/Bara-Kilat-Setup.exe" rel="noreferrer" class="ambil" title="Unduh installer Windows terbaru dari GitHub"><svg class="ic" aria-hidden="true"><use href="#i-unduh"/></svg>Unduh Gratis</a>
             <a class="bintangi-tanpa-angka" href="https://github.com/luzwaredigigoods-dot/Bara-Kilat" target="_blank" rel="noopener noreferrer" title="Buka repo Bara-Kilat lalu klik Star di kanan atas">
@@ -209,7 +210,7 @@
             <button data-mode="musik" aria-pressed="false"><svg class="ic ic-music-2" aria-hidden="true"><use href="#i-music-2"/></svg> Musik</button>
             <button data-mode="cuaca" aria-pressed="false"><svg class="ic ic-cloud-sun" aria-hidden="true"><use href="#i-cloud-sun"/></svg> Cuaca</button>
             <button data-mode="tidur" aria-pressed="false"><svg class="ic ic-moon-star" aria-hidden="true"><use href="#i-moon-star"/></svg> Tidur</button>
-            <button data-mode="agen" aria-pressed="false"><svg class="ic ic-bot" aria-hidden="true"><use href="#i-bot"/></svg> Agen AI</button>
+            <button data-mode="agen" aria-pressed="false" aria-describedby="info-sesi"><svg class="ic ic-bot" aria-hidden="true"><use href="#i-bot"/></svg> Agen AI</button>
           </div>
           <span role="status" class="sr" id="feedback"></span>
         </div>
@@ -350,6 +351,7 @@
               <button class="close-demo" aria-label="Tutup demo" title="Tutup demo (Esc)"><svg class="ic ic-x" aria-hidden="true"><use href="#i-x"/></svg></button>
             </div>
            </div>
+           <p class="info-agen-demo" role="note"><strong>Simulasi agen.</strong> Di aplikasi, hanya sesi lokal yang bisa dipantau dengan andal.</p>
            <div class="peta-demo" id="panduan-layar">
             <div class="isi-peta">
               <div class="judul-peta">
@@ -415,6 +417,13 @@
             <button data-solo="kilat"><svg class="ic ic-circle-play" aria-hidden="true"><use href="#i-circle-play"/></svg> Lihat aksi Kilat</button></div>
           </div>
         </div>
+        <aside class="info-agen" id="aktivitas-agen" aria-labelledby="judul-agen">
+          <svg class="ic" aria-hidden="true"><use href="#i-bot"/></svg>
+          <div>
+            <h3 id="judul-agen">Pemantauan aktivitas agen AI</h3>
+            <p>Saat ini, Bara &amp; Kilat hanya bisa memantau <strong>sesi lokal</strong> Claude Code dan Codex dengan andal. Artinya, agen dan aplikasi ini berjalan di komputer yang sama. Jika agen berjalan di cloud atau komputer lain, status dan notifikasinya bisa terlambat atau tidak muncul.</p>
+          </div>
+        </aside>
       </div>
     </section>
     <section class="instalasi wrap" id="instalasi" aria-labelledby="judul-instal">
@@ -483,7 +492,10 @@
       </div>
       <div class="answers">
         <details open><summary>Apa itu Bara &amp; Kilat? <svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
-          <p>Bara &amp; Kilat adalah notch interaktif di tepi layar Windows. Kamu bisa melihat jam, mencatat ide, mengatur timer, mengontrol musik, atau memeriksa cuaca dan agenda. Kalau kamu memakai Claude Code atau Codex, kedua maskot juga bisa menemani saat agen bekerja.</p>
+          <p>Bara &amp; Kilat adalah notch interaktif di tepi layar Windows. Kamu bisa melihat jam, mencatat ide, mengatur timer, mengontrol musik, atau memeriksa cuaca dan agenda. Kalau kamu memakai Claude Code atau Codex, kedua maskot juga bisa memantau sesi lokalmu.</p>
+        </details>
+        <details><summary>Apakah sesi di cloud juga terdeteksi? <svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Belum tentu. Yang menentukan adalah lokasi agen menjalankan tugas. Misalnya, kalau kamu membuka sesi di laptop tetapi tugasnya berjalan di cloud atau komputer lain, status dan notifikasi di notch bisa terlewat. Saat ini, <a href="#aktivitas-agen">pemantauan agen</a> hanya andal untuk sesi yang berjalan di komputer tempat Bara &amp; Kilat terpasang.</p>
         </details>
         <details><summary>Bisa pakai notch saja tanpa coding? <svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
           <p>Bisa. Buka <b>Pengaturan → Tampilan → Atur menu → Menu tersembunyi</b>. Ketuk <b>Agen</b> dan <b>Asisten</b> untuk menyembunyikan menu AI. Pilih semua nama di baris itu jika kamu hanya ingin notch dan maskot. Pengaturan dan Notifikasi tetap tersedia.</p>
