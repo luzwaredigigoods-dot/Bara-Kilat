@@ -1,16 +1,28 @@
 # Verifikasi / Verification
 
+**[2.1.0 R2](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/tag/v2.1.0-r2)** · Ambil semua berkas dari halaman R2. Nama berkas sama dengan rilis awal, tetapi isinya berbeda. Simpan unduhan R2 di folder tersendiri. Tautan `latest` di bawah hanya untuk rilis otomatis.
+
+**[2.1.0 R2](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/tag/v2.1.0-r2)** · Get all files from the R2 page and use a separate folder. File names match the original release, but the contents differ. The `latest` links below are for the automatic update only.
+
+**R2 · Windows 11 x64**
+
+[Installer R2](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/download/v2.1.0-r2/Bara-Kilat-Setup.exe) · [ZIP R2](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/download/v2.1.0-r2/Bara-Kilat-2.1.0.zip)
+
+[SHA256SUMS.txt](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/download/v2.1.0-r2/SHA256SUMS.txt) · [SHA256SUMS.txt.sig](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/download/v2.1.0-r2/SHA256SUMS.txt.sig) · [Bara-Kilat-public.pem](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/download/v2.1.0-r2/Bara-Kilat-public.pem) · [bara-kilat.json](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/download/v2.1.0-r2/bara-kilat.json)
+
+Manifes R2 hanya untuk verifikasi manual. / The R2 manifest is for manual verification only.
+
 ## Bahasa Indonesia
 
 Paket 2.1.0 belum memakai tanda tangan Authenticode dengan sertifikat penerbit Windows. Windows dapat memperingatkan tentang penerbit yang tidak dikenal. Periksa alamat repositori dan berkas sebelum membuka. Jika nilai berbeda, hentikan pemasangan.
 
-Unduh **SHA256SUMS.txt**, **SHA256SUMS.txt.sig**, dan **Bara-Kilat-public.pem** bersama pemasang atau ZIP dari [rilis yang sama](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest). Jalankan perintah PowerShell 7 di bawah dalam folder unduhan. Ganti nama pemasang dengan nama ZIP bila perlu. Bandingkan sidik jari kunci dengan salinan tepercaya yang disimpan sebelumnya. Kunci yang baru diambil dari lokasi yang sama dengan paket tidak dapat membuktikan identitas penerbit secara mandiri.
+Unduh **SHA256SUMS.txt**, **SHA256SUMS.txt.sig**, dan **Bara-Kilat-public.pem** bersama pemasang atau ZIP dari [halaman R2](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/tag/v2.1.0-r2) untuk pemasangan manual, atau [Latest](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest) untuk jalur otomatis. Jalankan perintah PowerShell 7 di bawah dalam folder unduhan. Ganti nama pemasang dengan nama ZIP bila perlu. Bandingkan sidik jari kunci dengan salinan tepercaya yang disimpan sebelumnya. Kunci yang baru diambil dari lokasi yang sama dengan paket tidak dapat membuktikan identitas penerbit secara mandiri.
 
 ## English
 
 Version 2.1.0 has no Windows Authenticode publisher signature. Windows may display an unknown publisher warning. Check the repository address and verify the files before opening them. Stop if any check fails.
 
-Download **SHA256SUMS.txt**, **SHA256SUMS.txt.sig**, and **Bara-Kilat-public.pem** alongside the installer or portable ZIP from the [same release](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest). Run the PowerShell 7 commands below in that folder. Substitute the ZIP filename if needed. Compare the public key fingerprint with a trusted copy saved earlier. A key downloaded alongside a package cannot establish publisher identity by itself.
+Download **SHA256SUMS.txt**, **SHA256SUMS.txt.sig**, and **Bara-Kilat-public.pem** alongside the installer or portable ZIP from the [R2 release](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/tag/v2.1.0-r2) for manual installation or [Latest](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest) for automatic updates. Run the PowerShell 7 commands below in that folder. Substitute the ZIP filename if needed. Compare the public key fingerprint with a trusted copy saved earlier. A key downloaded alongside a package cannot establish publisher identity by itself.
 
 **SHA-256 · Bara-Kilat-public.pem**
 

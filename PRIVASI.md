@@ -2,6 +2,8 @@
 
 ## Bahasa Indonesia
 
+Sejak 2.1.0 R2, kartu dapat menampilkan keterangan permintaan dari agen. Bila pemantauan lokal aktif, nama sesi yang tersedia dari metadata lokal dapat muncul pada kartu, panel dan riwayat. Label tambahan disusun di PC. Aplikasi tidak menyalin teks perintah atau deskripsi tindakan ke riwayat notifikasi.
+
 Profil lokal di %APPDATA%\Bara & Kilat\Profil menyimpan pengaturan dan data fitur seperti tugas, catatan, riwayat dan cache. Integrasi aktif dapat membaca clipboard, notifikasi, jendela, media, berkas dan kegiatan agen di komputer. Jangan bagikan folder profil. Untuk menghapus data lokal, putuskan integrasi, keluar dari aplikasi, lalu hapus profil setelah mencadangkan data yang diperlukan.
 
 Saat dipakai, cuaca mengirim koordinat dibulatkan ke MET Norway. Mode lirik mengirim judul, artis, album dan durasi ke LRCLIB serta menyimpan hasil di cache. Pencarian lirik dapat dimatikan di pengaturan Musik. Kurs memakai Frankfurter atau ExchangeRate-API. Pencarian kota dan hitungan salat berjalan lokal.
@@ -17,6 +19,8 @@ Setelah Anda menyetujui sambungan agen, aplikasi dapat menambahkan blok petunjuk
 Kunci layanan disimpan menggunakan fasilitas enkripsi Windows melalui Electron bila tersedia. Jika enkripsi tidak tersedia, aplikasi dapat memakai penyimpanan sementara di memori. Cadangan profil disimpan di %APPDATA%\Bara & Kilat\Cadangan. Pemasang, data peluncur dan berkas unduhan berada di %LOCALAPPDATA%\Bara & Kilat. Hapus cadangan terpisah bila tidak diperlukan. Jangan bagikan profil, log, cadangan maupun konfigurasi agen dalam laporan publik.
 
 ## English
+
+Starting with 2.1.0 R2, cards can display the agent’s description of a request. When local monitoring is enabled, session names from local metadata may appear on cards, in the panel and in history. These labels are prepared on your PC. The app does not copy commands or action descriptions into notification history.
 
 The local profile at %APPDATA%\Bara & Kilat\Profil stores settings and feature data such as tasks, notes, history and caches. Enabled integrations may read clipboard contents, notifications, windows, media, files and agent activity on your device. Keep the profile private. To erase local data, disconnect integrations, exit the app and delete the profile after backing up what you need.
 

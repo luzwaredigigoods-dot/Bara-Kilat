@@ -34,7 +34,23 @@ If Bara & Kilat helps your workflow, consider starring this repository so other 
 
 ## Getting started / Panduan instalasi
 
-**Rilis stabil terbaru / Latest stable release: [v2.1.0](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest) · Windows 11 x64** · Bahasa Indonesia / English · Luzware Digital Goods
+### 2.1.0 R2 · Unduhan manual / Manual download
+
+**[Unduh 2.1.0 R2 / Download 2.1.0 R2](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/download/v2.1.0-r2/Bara-Kilat-Setup.exe)** · [ZIP R2](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/download/v2.1.0-r2/Bara-Kilat-2.1.0.zip) · [Checksum dan tanda tangan / Checksums and signature](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/tag/v2.1.0-r2)
+
+R2 menambahkan judul tindakan, nama sesi dan penutupan kartu yang sudah selesai. Cadangkan profil dan keluar dari ikon baki sebelum memasang. Periksa **Pengaturan → Tentang → R2**. R2 tersedia secara manual. Pembaru otomatis tetap mengarah ke 2.1.0 awal.
+
+R2 adds action titles, session names and automatic dismissal of resolved cards. Back up your profile and quit from the system tray first. Check **Settings → About → R2**. R2 is a manual download. Automatic updates still point to the original 2.1.0 release.
+
+Simpan salinan `%APPDATA%\Bara & Kilat\Profil` di tempat pribadi sebelum memasang R2. Versi sama tidak memicu cadangan otomatis baru.
+
+Save a private copy of the profile folder above before installing R2. Installing the same version does not create a new automatic backup.
+
+[Verifikasi R2 / Verify R2](VERIFIKASI.md) · [Batas pengujian / Test coverage](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/tag/v2.1.0-r2)
+
+### Rilis otomatis / Automatic update
+
+**[2.1.0](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/tag/v2.1.0) · Windows 11 x64** · Bahasa Indonesia / English · Luzware Digital Goods
 
 [Unduh pemasang Windows / Download Windows Setup](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest/download/Bara-Kilat-Setup.exe) · [ZIP portable dan checksum / Portable ZIP and checksums](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest) · [Riwayat / Changelog](CHANGELOG.md)
 
