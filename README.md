@@ -34,7 +34,7 @@ If Bara & Kilat helps your workflow, consider starring this repository so other 
 
 ## Getting started / Panduan instalasi
 
-**Rilis stabil terbaru / Latest stable release: [v2.0.2](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest) · Windows 11 x64** · Bahasa Indonesia / English · Luzware Digital Goods
+**Rilis stabil terbaru / Latest stable release: [v2.1.0](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest) · Windows 11 x64** · Bahasa Indonesia / English · Luzware Digital Goods
 
 [Unduh pemasang Windows / Download Windows Setup](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest/download/Bara-Kilat-Setup.exe) · [ZIP portable dan checksum / Portable ZIP and checksums](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest) · [Riwayat / Changelog](CHANGELOG.md)
 
@@ -42,12 +42,10 @@ If Bara & Kilat helps your workflow, consider starring this repository so other 
 
 Bara & Kilat menempatkan tugas, agenda, catatan, kontrol musik dan kabar aplikasi di tepi layar. Bara dan Kilat juga bisa menunjukkan aktivitas Claude Code dan Codex. Pemakaian pribadi maupun pekerjaan gratis. [Traktir Bara & Kilat](https://sociabuzz.com/luzvicode/tribe) bersifat sukarela.
 
-1. **Baru pertama kali memasang Bara & Kilat?** Unduh versi stabil terbaru dari tautan di atas. Jika melakukan pembaruan manual, tutup aplikasi lama dari ikon baki dan simpan foldernya sampai versi baru berhasil dibuka.
+1. **Sudah memakai 1.26.30 atau lebih baru?** Langsung ke langkah 4. Untuk pemasangan manual, tutup versi lama melalui ikon baki dan simpan foldernya sampai versi baru berhasil dibuka.
 2. [Periksa unduhan](VERIFIKASI.md). Jalankan **Bara-Kilat-Setup.exe** sebagai pengguna biasa. Untuk versi portable, ekstrak seluruh ZIP ke lokasi tetap dan buka **Bara & Kilat.exe**. Jangan jalankan dari dalam ZIP.
 3. Arahkan kursor ke notch, lalu pilih fitur. Tekan **Ctrl + Alt + B** untuk membuka panel dengan pintasan bawaan. Saat aplikasi berjalan, **Ctrl + Alt + Shift + B** memulihkan taskbar.
 4. Di **Pengaturan → Tentang**, pilih **Periksa pembaruan**. Aplikasi memeriksa rilis stabil di GitHub ketika dibuka dan setiap 12 jam. Pemeriksaan otomatis bisa dimatikan. Unduh otomatis mati secara bawaan. Pilih **Perbarui** untuk mengunduh dan **Mulai ulang** untuk memasang. **Nanti** mempertahankan sesi saat ini.
-
-> **Catatan khusus pengguna versi lama:** Jika sebelumnya menggunakan v1.26.30 atau versi yang lebih baru, pembaruan dapat dilakukan melalui langkah 4 tanpa mengunduh ulang secara manual. v1.26.30 adalah versi historis, bukan versi terbaru.
 
 Kedua paket memakai profil akun Windows yang sama dan mendaftarkan peluncur di Start. Setelah Anda mengonfirmasi sambungan di Pengaturan → Agen, aplikasi dapat memasang integrasi pertanyaan lokal dan mencadangkan pengaturan terkait. Izin tindakan terpisah dari pilihan tugas. Tinjau **Pengaturan → Agen** dan [Privasi](PRIVASI.md) sebelum mengaktifkan integrasi tambahan.
 
@@ -58,18 +56,18 @@ Untuk menghapus aplikasi, putuskan integrasi agen, matikan Mulai bersama Windows
 - Bara dan Kilat memberi tahu saat satu sesi selesai, meski sesi lain masih bekerja.
 - Atur **Umum → Lokasi** untuk cuaca dan waktu salat. Lokasi Windows dan kota manual tersedia meskipun menu Salat disembunyikan.
 - Agenda dapat digunakan tanpa akun. Opsi iCal di **Fitur → Agenda** menampilkan jadwal dari tautan kalender pribadi tanpa mengubah kalender asal.
-- Pemasangan baru memantau sesi lokal Claude Code dan Codex. Notifikasi Windows dari Codex tidak memastikan sebuah tugas selesai. Profil yang pernah mengatur cloud masih dapat mengelola koneksinya di **Agen → Sesi cloud**. Mematikan penerima tidak otomatis mematikan Tailscale Funnel.
+- Klik maskot sekali untuk membuka pintasan atau dua kali untuk melihat panel agen. Panggilan suara memerlukan aplikasi desktop yang mendukung fitur tersebut. Periksa sambungan dan izin mikrofon di aplikasi tujuan.
+- Buka Pengaturan → Agen → Hubungkan semua untuk memeriksa Claude Code dan Codex. Pemantauan Desktop dan sambung ulang otomatis dapat diaktifkan terpisah. Cloud memerlukan penerima dan pengirim yang dipasangkan. VPS memerlukan SSH. Jawab izin jarak jauh di aplikasi asal. Menonaktifkan penerima tidak otomatis menutup Tailscale Funnel.
+- Pulihkan jendela transfer dari Mini Dock. Klik pratinjau notifikasi Windows untuk mencoba tindakan utamanya. Windows dapat tetap menampilkan pemberitahuan prioritas.
 
 ## English
 
 Bara & Kilat puts tasks, calendar events, notes, media controls and notifications at the edge of your desktop. The two mascots can also show activity in Claude Code and Codex. All features are free for personal and professional use. [Donations](https://sociabuzz.com/luzvicode/tribe) are optional.
 
-1. **Installing Bara & Kilat for the first time?** Download the latest stable release using the link above. For manual updates, quit the older app from the tray and keep its folder until the new version opens successfully.
+1. **Already running 1.26.30 or later?** Go straight to step 4. For manual installation, quit the old app from the tray and keep its folder until the new version opens successfully.
 2. [Verify the download](VERIFIKASI.md). Run **Bara-Kilat-Setup.exe** as a standard user. For portable use, extract the entire ZIP to a permanent folder, then open **Bara & Kilat.exe**.
 3. Hover over the notch or press **Ctrl + Alt + B** with default shortcuts. Select English in **Pengaturan → Umum → Bahasa**. Press **Ctrl + Alt + Shift + B** while the app is running to restore the taskbar.
 4. Open **Settings → About → Check for updates**. Stable releases are checked on startup and every 12 hours. You can turn this off. Automatic downloads are off by default. Choose **Update** to download and **Restart** to install. Choose **Later** to keep working.
-
-> **Note for existing users:** If you previously installed v1.26.30 or a later version, you can update using step 4 instead of downloading manually. v1.26.30 is a historical release, not the latest version.
 
 Both packages share a Windows user profile and register a Start shortcut. After you confirm a connection in Settings → Agents, the app can install local question integrations and back up the affected configuration. Task choices are separate from action approvals. Check **Settings → Agents** and [Privacy](PRIVASI.md) before enabling further integrations.
 
@@ -80,7 +78,9 @@ To remove the app, disconnect the agent integrations, disable startup and taskba
 - Bara and Kilat notify you when a session finishes, even while other sessions are still active.
 - Use **General → Location** for weather and prayer times. Windows location and manual city selection work even when the Prayer menu is hidden.
 - The calendar works without an account. Use iCal in **Features → Calendar** to view an external calendar through its private link. Changes are not sent back.
-- New installations monitor local Claude Code and Codex sessions. Windows notifications from Codex do not confirm task completion. Existing cloud configurations remain manageable in **Agents → Cloud sessions**. Turning off the receiver does not turn off Tailscale Funnel.
+- Click a mascot once for shortcuts or twice for the agent panel. Voice calls require a compatible desktop app. Check the connection and microphone permission in that app.
+- Open Settings → Agents → Connect all to check Claude Code and Codex. Desktop monitoring and automatic reconnect are separate options. Cloud needs a paired sender and receiver. VPS connections require SSH. Respond to remote approvals in the original app. Turning off the receiver does not turn off Tailscale Funnel.
+- Restore file transfer windows from the Mini Dock. Click a Windows notification preview to request its primary action. Windows may still show priority banners.
 
 [Lisensi / License](LISENSI.md) · [Privasi / Privacy](PRIVASI.md) · [Verifikasi / Verification](VERIFIKASI.md) · [Semua rilis / All releases](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases)
 

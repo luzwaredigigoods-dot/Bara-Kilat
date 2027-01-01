@@ -1,5 +1,31 @@
 # Riwayat perubahan / Changelog
 
+## [2.1.0](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/tag/v2.1.0)
+
+### Bahasa Indonesia
+
+- Pulihkan transfer dari Mini Dock. Jika Windows menggabungkan beberapa transfer dalam satu jendela, Mini Dock menampilkan satu ikon untuk jendela itu.
+- Pilih **Buka** pada pratinjau atau daftar notifikasi untuk menjalankan tindakan utama kartu Windows. Bila kartu tidak dapat dikenali dengan pasti, pilih kartu aslinya di pusat notifikasi. Windows masih dapat menampilkan banner prioritas.
+- Notifikasi timer Clock menampilkan judul yang terbaca. Agenda memeriksa alamat iCal sebelum menyimpan dan mempertahankan alamat lama jika penggantinya tidak valid.
+- Buka Pengaturan → Agen → Hubungkan semua untuk memeriksa Claude Code dan Codex. Pemantauan Desktop dan sambung ulang otomatis dapat diaktifkan terpisah. Cloud memerlukan penerima dan pengirim yang dipasangkan. VPS memerlukan SSH. Jawab izin jarak jauh di aplikasi asal.
+- Panduan awal menjelaskan cara membuka pintasan dengan satu klik pada maskot dan panel agen dengan dua klik. Panggilan suara memerlukan aplikasi desktop yang mendukung fitur tersebut. Periksa sambungan dan izin mikrofon di aplikasi tujuan.
+- Pemasang kini menampilkan tanda & pada nama Bara & Kilat.
+- Asisten menampilkan Bara dan Kilat dalam gaya piksel. Mode Hemat mempertahankan gambar diam.
+- Alarm menunggu penyimpanan berhasil. Urungkan tidak lagi menggandakan hasil sesi yang dilanjutkan.
+- Kartu jawaban memberi petunjuk untuk teks sensitif dan batas 500 karakter. Notifikasi membedakan waktu menjawab yang habis dari koneksi terputus.
+
+### English
+
+- Restore transfers from the Mini Dock. When Windows groups several transfers in one window, the Mini Dock shows one icon for that window.
+- Choose **Open** on a preview or in the notification list to request the Windows notification’s primary action. If the app cannot identify a unique match, select the original card in Notification Center. Windows may still show priority banners.
+- Clock timers show a readable notification title. Agenda checks iCal addresses before saving and keeps the previous address if the replacement is invalid.
+- Open Settings → Agents → Connect all to check Claude Code and Codex. Desktop monitoring and automatic reconnect are separate options. Cloud needs a paired sender and receiver. VPS connections require SSH. Respond to remote approvals in the original app.
+- The welcome guide explains how to click a mascot once for shortcuts or twice for the agent panel. Voice calls require a compatible desktop app. Check the connection and microphone permission in that app.
+- The installer now displays the ampersand in Bara & Kilat.
+- Pixel companions appear above the assistant input. Reduced motion keeps them still.
+- Alarms confirm changes after a successful save. Undo no longer duplicates results from resumed sessions.
+- Reply cards explain sensitive text and the 500-character limit. Notifications distinguish expired questions from disconnected sessions.
+
 ## [2.0.2](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/tag/v2.0.2)
 
 ### Bahasa Indonesia
