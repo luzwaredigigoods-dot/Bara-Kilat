@@ -8,7 +8,7 @@
 2. **Nama sesi.** Panel agen dan riwayat menampilkan nama sesi lokal bila tersedia, termasuk saat bekerja, menunggu, selesai atau gagal. Hasil paralel tetap dipisahkan per sesi.
 3. **Kartu mengikuti sesi asal.** Saat penghubung menutup permintaan atau melaporkan penyelesaian yang cocok, kartu itu hilang dan antrean berlanjut. Sambungan putus tidak berarti izin diberikan. Jika aplikasi asal tidak mengirim tanda yang dapat dicocokkan, kartu mungkin tetap terlihat sampai batas waktu.
 
-R2 dipasang manual. Cadangkan profil, keluar dari ikon baki, lalu jalankan pemasang dari halaman R2. Periksa tanda **R2** di **Pengaturan → Tentang**. Nomor aplikasi tetap 2.1.0 sehingga tidak ada pembaruan otomatis dari 2.1.0 ke R2 maupun cadangan otomatis baru karena perubahan versi.
+R2 dipasang manual. Keluar melalui ikon baki, cadangkan profil, lalu jalankan pemasang dari halaman R2. Periksa tanda **R2** di **Pengaturan → Tentang**. Nomor aplikasi tetap 2.1.0 sehingga tidak ada pembaruan otomatis dari 2.1.0 ke R2 maupun cadangan otomatis baru karena perubahan versi.
 
 Pengujian R2 mencakup simulasi dan kanal Windows dengan data uji. Jawaban langsung di terminal dan desktop kedua agen belum diuji ulang. Batas uji v2.1.0 awal tetap berlaku. Pemasang belum memiliki tanda tangan penerbit Windows. Periksa checksum dan tanda tangan dari halaman R2.
 
@@ -18,7 +18,7 @@ Pengujian R2 mencakup simulasi dan kanal Windows dengan data uji. Jawaban langsu
 2. **Session names.** The agent panel and history use the local session name when available, including while working, waiting, after completion or on failure. Parallel results keep their individual session names.
 3. **Cards follow the original session.** When the bridge closes a request or reports a matching completion, that card disappears and the queue advances. A disconnection never grants permission. If the original app sends no matching signal, the card may stay visible until timeout.
 
-Install R2 manually. Back up your profile, quit from the system tray and run the installer from the R2 release. Check for **R2** in **Settings → About**. The app version stays at 2.1.0, so the updater will not offer R2 over 2.1.0 and the version change backup will not run.
+Install R2 manually. Quit from the system tray, back up your profile and run the installer from the R2 release. Check for **R2** in **Settings → About**. The app version stays at 2.1.0, so the updater will not offer R2 over 2.1.0 and the version change backup will not run.
 
 R2 testing used simulations and Windows channels with test data. Live responses in both agents’ terminal and desktop apps have not been retested. The original 2.1.0 test limitations still apply. The installer has no Windows publisher signature. Verify the checksums and signature from the R2 release.
 

@@ -7,11 +7,29 @@
 
 **Two little companions for vibe coding, AI coding agents, and a cleaner Windows desktop.**
 
-[**Download for Windows**](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest/download/Bara-Kilat-Setup.exe) · [**Try the interactive web demo**](https://luzwaredigigoods-dot.github.io/Bara-Kilat/) · [Instagram](https://www.instagram.com/bara_kilat_notch/) · [Report feedback](https://github.com/luzwaredigigoods-dot/Bara-Kilat/issues)
+[**2.1.0 R2 · Unduh manual / Manual install**](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/download/v2.1.0-r2/Bara-Kilat-Setup.exe) · [**ZIP R2**](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/download/v2.1.0-r2/Bara-Kilat-2.1.0.zip) · [**Coba kartu agen / Try the cards**](https://luzwaredigigoods-dot.github.io/Bara-Kilat/#r2)
+
+[Unduh dari kanal otomatis / Download from the automatic channel](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/latest/download/Bara-Kilat-Setup.exe) · [Instagram](https://www.instagram.com/bara_kilat_notch/) · [Report feedback](https://github.com/luzwaredigigoods-dot/Bara-Kilat/issues)
 
 Windows 11 x64 · Free for personal and professional use · English & Bahasa Indonesia
 
 </div>
+
+## Yang baru di 2.1.0 R2 / What’s new in 2.1.0 R2
+
+**Bara · Claude Code** &nbsp; / &nbsp; **Kilat · Codex**
+
+| Di notch | Bahasa Indonesia | English |
+| --- | --- | --- |
+| **Tindakan / Action** | Judul di atas perintah menjelaskan apa yang ingin dilakukan agen. Periksa perintahnya sebelum memilih **Izinkan** atau **Tolak**. | The title above a command explains what the agent wants to do. Read the command before choosing **Allow** or **Deny**. |
+| **Sesi / Session** | Jika tersedia, nama sesi muncul di panel agen dan riwayat. Satu sesi bisa selesai saat sesi lain masih berjalan. | The agent panel and history show session names when available. One session can finish while another keeps running. |
+| **Antrean / Queue** | Saat penghubung menutup permintaan atau mengonfirmasi penyelesaian yang cocok, kartu itu hilang dan antrean berlanjut. Sambungan terputus tidak memberi izin. | When the connection reports that a request closed or a matching action finished, that card clears and the queue advances. Losing the connection never grants permission. |
+
+[**Coba tiga simulasi dengan data contoh / Try three simulations with sample data**](https://luzwaredigigoods-dot.github.io/Bara-Kilat/#r2) · [Batas pengujian / Test coverage](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/tag/v2.1.0-r2)
+
+**R2 dipasang manual.** Kanal otomatis masih menyediakan 2.1.0 awal. Simpan cadangan profil sebelum memasang R2.
+
+**Install R2 manually.** The automatic channel still delivers the original 2.1.0. Back up your profile before installing R2.
 
 ## A smarter notch for your desktop
 
@@ -30,7 +48,7 @@ Bara & Kilat is an independent Dynamic Island-style Windows desktop widget, pair
 
 If Bara & Kilat helps your workflow, consider starring this repository so other Windows and AI coding users can discover it. Feedback is welcome through [GitHub Issues](https://github.com/luzwaredigigoods-dot/Bara-Kilat/issues).
 
-> Repositori ini adalah kanal distribusi resmi. Source code aplikasi tetap privat. / This is the official distribution repository; the application source code remains private. Bara & Kilat is not affiliated with Apple, Anthropic or OpenAI.
+> Repositori ini adalah kanal distribusi resmi. Kode sumber aplikasi tetap privat. / This is the official distribution repository. Application source code remains private. Bara & Kilat is not affiliated with Apple, Anthropic or OpenAI.
 
 ## Getting started / Panduan instalasi
 
@@ -38,13 +56,17 @@ If Bara & Kilat helps your workflow, consider starring this repository so other 
 
 **[Unduh 2.1.0 R2 / Download 2.1.0 R2](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/download/v2.1.0-r2/Bara-Kilat-Setup.exe)** · [ZIP R2](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/download/v2.1.0-r2/Bara-Kilat-2.1.0.zip) · [Checksum dan tanda tangan / Checksums and signature](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/tag/v2.1.0-r2)
 
-R2 menambahkan judul tindakan, nama sesi dan penutupan kartu yang sudah selesai. Cadangkan profil dan keluar dari ikon baki sebelum memasang. Periksa **Pengaturan → Tentang → R2**. R2 tersedia secara manual. Pembaru otomatis tetap mengarah ke 2.1.0 awal.
+#### Pasang R2
 
-R2 adds action titles, session names and automatic dismissal of resolved cards. Back up your profile and quit from the system tray first. Check **Settings → About → R2**. R2 is a manual download. Automatic updates still point to the original 2.1.0 release.
+1. Jika aplikasi sudah berjalan, keluar melalui ikon baki Windows. Salin `%APPDATA%\Bara & Kilat\Profil` ke tempat pribadi jika folder itu sudah ada. Memasang revisi dengan nomor versi yang sama tidak memicu cadangan otomatis baru.
+2. Simpan unduhan R2 di folder terpisah. Nama berkas sama dengan rilis awal. Cocokkan berkas dengan checksum dan tanda tangan **rilis R2**. Pemasang belum memiliki tanda tangan penerbit Windows.
+3. Jalankan pemasang atau ekstrak seluruh ZIP dan buka **Bara & Kilat.exe**. Buka **Pengaturan → Tentang** dan cari **R2** di samping versi 2.1.0.
 
-Simpan salinan `%APPDATA%\Bara & Kilat\Profil` di tempat pribadi sebelum memasang R2. Versi sama tidak memicu cadangan otomatis baru.
+#### Install R2
 
-Save a private copy of the profile folder above before installing R2. Installing the same version does not create a new automatic backup.
+1. If the app is running, quit from the Windows system tray. Save a private copy of `%APPDATA%\Bara & Kilat\Profil` if the folder exists. Installing a revision with the same version number does not trigger a new automatic backup.
+2. Use a separate download folder. The original release uses the same filenames. Verify the files against the **R2 release** checksums and signature. The installer has no Windows publisher signature.
+3. Run the installer or extract the entire ZIP and launch **Bara & Kilat.exe**. Open **Settings → About** and look for **R2** alongside version 2.1.0.
 
 [Verifikasi R2 / Verify R2](VERIFIKASI.md) · [Batas pengujian / Test coverage](https://github.com/luzwaredigigoods-dot/Bara-Kilat/releases/tag/v2.1.0-r2)
 
@@ -58,10 +80,10 @@ Save a private copy of the profile folder above before installing R2. Installing
 
 Bara & Kilat menempatkan tugas, agenda, catatan, kontrol musik dan kabar aplikasi di tepi layar. Bara dan Kilat juga bisa menunjukkan aktivitas Claude Code dan Codex. Pemakaian pribadi maupun pekerjaan gratis. [Traktir Bara & Kilat](https://sociabuzz.com/luzvicode/tribe) bersifat sukarela.
 
-1. **Sudah memakai 1.26.30 atau lebih baru?** Langsung ke langkah 4. Untuk pemasangan manual, tutup versi lama melalui ikon baki dan simpan foldernya sampai versi baru berhasil dibuka.
+1. **Untuk R2**, ikuti panduan unduhan manual di atas. **Untuk kanal otomatis**, pengguna 1.26.30 atau lebih baru bisa langsung ke langkah 4. Jika memasang pertama kali, pilih installer atau ZIP.
 2. [Periksa unduhan](VERIFIKASI.md). Jalankan **Bara-Kilat-Setup.exe** sebagai pengguna biasa. Untuk versi portable, ekstrak seluruh ZIP ke lokasi tetap dan buka **Bara & Kilat.exe**. Jangan jalankan dari dalam ZIP.
 3. Arahkan kursor ke notch, lalu pilih fitur. Tekan **Ctrl + Alt + B** untuk membuka panel dengan pintasan bawaan. Saat aplikasi berjalan, **Ctrl + Alt + Shift + B** memulihkan taskbar.
-4. Di **Pengaturan → Tentang**, pilih **Periksa pembaruan**. Aplikasi memeriksa rilis stabil di GitHub ketika dibuka dan setiap 12 jam. Pemeriksaan otomatis bisa dimatikan. Unduh otomatis mati secara bawaan. Pilih **Perbarui** untuk mengunduh dan **Mulai ulang** untuk memasang. **Nanti** mempertahankan sesi saat ini.
+4. Di **Pengaturan → Tentang**, pilih **Periksa pembaruan** untuk kanal otomatis. R2 tidak muncul di sini. Aplikasi memeriksa rilis stabil di GitHub ketika dibuka dan setiap 12 jam. Pemeriksaan otomatis bisa dimatikan. Unduh otomatis mati secara bawaan. Pilih **Perbarui** untuk mengunduh dan **Mulai ulang** untuk memasang. **Nanti** mempertahankan sesi saat ini.
 
 Kedua paket memakai profil akun Windows yang sama dan mendaftarkan peluncur di Start. Setelah Anda mengonfirmasi sambungan di Pengaturan → Agen, aplikasi dapat memasang integrasi pertanyaan lokal dan mencadangkan pengaturan terkait. Izin tindakan terpisah dari pilihan tugas. Tinjau **Pengaturan → Agen** dan [Privasi](PRIVASI.md) sebelum mengaktifkan integrasi tambahan.
 
@@ -80,10 +102,10 @@ Untuk menghapus aplikasi, putuskan integrasi agen, matikan Mulai bersama Windows
 
 Bara & Kilat puts tasks, calendar events, notes, media controls and notifications at the edge of your desktop. The two mascots can also show activity in Claude Code and Codex. All features are free for personal and professional use. [Donations](https://sociabuzz.com/luzvicode/tribe) are optional.
 
-1. **Already running 1.26.30 or later?** Go straight to step 4. For manual installation, quit the old app from the tray and keep its folder until the new version opens successfully.
+1. **For R2**, follow the manual download instructions above. **For the automatic channel**, users on 1.26.30 or later can skip to step 4. For a first installation, choose the installer or ZIP.
 2. [Verify the download](VERIFIKASI.md). Run **Bara-Kilat-Setup.exe** as a standard user. For portable use, extract the entire ZIP to a permanent folder, then open **Bara & Kilat.exe**.
 3. Hover over the notch or press **Ctrl + Alt + B** with default shortcuts. Select English in **Pengaturan → Umum → Bahasa**. Press **Ctrl + Alt + Shift + B** while the app is running to restore the taskbar.
-4. Open **Settings → About → Check for updates**. Stable releases are checked on startup and every 12 hours. You can turn this off. Automatic downloads are off by default. Choose **Update** to download and **Restart** to install. Choose **Later** to keep working.
+4. Open **Settings → About → Check for updates** for the automatic channel. R2 is only available as a manual download. Stable releases are checked on startup and every 12 hours. You can turn this off. Automatic downloads are off by default. Choose **Update** to download and **Restart** to install. Choose **Later** to keep working.
 
 Both packages share a Windows user profile and register a Start shortcut. After you confirm a connection in Settings → Agents, the app can install local question integrations and back up the affected configuration. Task choices are separate from action approvals. Check **Settings → Agents** and [Privacy](PRIVASI.md) before enabling further integrations.
 
